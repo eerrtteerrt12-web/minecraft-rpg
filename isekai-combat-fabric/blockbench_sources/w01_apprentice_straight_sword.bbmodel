@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "bedrock",
+    "box_uv": true
+  },
+  "name": "w01_apprentice_straight_sword",
+  "geometry": {
+    "description": {
+      "identifier": "geometry.isekaicombat.w01_apprentice_straight_sword",
+      "texture_width": 64,
+      "texture_height": 64,
+      "visible_bounds_width": 2.0,
+      "visible_bounds_height": 2.5,
+      "visible_bounds_offset": [
+        0,
+        0.5,
+        0
+      ]
+    },
+    "bones": [
+      {
+        "name": "grip_root",
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -0.28,
+              -1.44,
+              -0.28
+            ],
+            "size": [
+              0.56,
+              2.88,
+              0.56
+            ],
+            "uv": [
+              0,
+              0
+            ]
+          },
+          {
+            "origin": [
+              -0.4,
+              -2.08,
+              -0.4
+            ],
+            "size": [
+              0.8,
+              0.64,
+              0.8
+            ],
+            "uv": [
+              8,
+              0
+            ]
+          },
+          {
+            "origin": [
+              -1.92,
+              1.44,
+              -0.24
+            ],
+            "size": [
+              3.84,
+              0.48,
+              0.48
+            ],
+            "uv": [
+              0,
+              8
+            ]
+          }
+        ],
+        "locators": {
+          "sword_hilt": [
+            0.0,
+            1.92,
+            0.0
+          ]
+        }
+      },
+      {
+        "name": "blade_body",
+        "parent": "grip_root",
+        "pivot": [
+          0,
+          1.92,
+          0
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -0.36,
+              1.92,
+              -0.12
+            ],
+            "size": [
+              0.72,
+              7.2,
+              0.24
+            ],
+            "uv": [
+              0,
+              16
+            ]
+          },
+          {
+            "origin": [
+              -0.24,
+              9.12,
+              -0.1
+            ],
+            "size": [
+              0.48,
+              4.8,
+              0.2
+            ],
+            "uv": [
+              8,
+              16
+            ]
+          },
+          {
+            "origin": [
+              -0.16,
+              13.92,
+              -0.08
+            ],
+            "size": [
+              0.32,
+              0.8,
+              0.16
+            ],
+            "uv": [
+              16,
+              16
+            ]
+          }
+        ],
+        "locators": {
+          "sword_tip": [
+            0.0,
+            14.72,
+            0.0
+          ]
+        }
+      }
+    ]
+  }
+}

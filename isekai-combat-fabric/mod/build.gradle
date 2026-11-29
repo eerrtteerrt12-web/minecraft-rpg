@@ -1,0 +1,92 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+}
+
+version = rootProject.property('mod_version')
+group = rootProject.property('maven_group')
+
+base {
+    archivesName = rootProject.property('archives_base_name')
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroup('software.bernie.geckolib') }
+    }
+    maven {
+        name = 'Modrinth Maven'
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup('maven.modrinth') }
+    }
+}
+
+// 한 모드 안에 공용(main: 서버 판정 + 등록)과 클라이언트 전용(client: 입력·카메라·그리기·HUD) 소스를 나눈다.
+// 전용 서버에서는 client 쪽 코드를 불러오지 않는다.
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        isekaicombat {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+    runs {
+        // 개발용 자동 시연: 시험 서버(127.0.0.1:25599)에 Tester 로 접속해 장면별 스크린샷을 찍는다
+        demo {
+            client()
+            name = "Isekai Demo"
+            vmArg "-Disekaicombat.autodemo=true"
+            programArgs "--username", "Tester", "--quickPlayMultiplayer", "127.0.0.1:25599", "--width", "1600", "--height", "900"
+            runDir "run-demo"
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+    mappings "net.fabricmc:yarn:${rootProject.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_version}"
+
+    // GeckoLib 5.2.2 (Fabric 1.21.8): 같은 geo.json 을 GeckoLib 도 읽어 형식을 검증(클라이언트)
+    modImplementation "software.bernie.geckolib:geckolib-fabric-${rootProject.minecraft_version}:${rootProject.geckolib_version}"
+    // Player Animation Library 1.1.2+mc.1.21.8: 1.21.8 + GeckoLib 5.2.2 조합에서 시작 중 충돌(mocha 클래스 없음)해서 실행에는 넣지 않음.
+    // 전투 자세는 판정과 같은 리그로 직접 적용하므로 필요 없음(구현_결정사항 2장)
+    modCompileOnly "maven.modrinth:player-animation-library:dIf3Q9r1"
+
+    // 서버 판정·클라이언트 그리기가 같이 쓰는 계산(관절·모션·판정 수학). 모드 jar 안에 같이 들어간다
+    implementation project(path: ':shared')
+    include project(':shared')
+
+    testImplementation "org.junit.jupiter:junit-jupiter:5.10.3"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher"
+}
+
+processResources {
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": inputs.properties.version
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = 'UTF-8'
+    it.options.release = 21
+}
+
+test {
+    useJUnitPlatform()
+    testLogging {
+        events "passed", "skipped", "failed"
+        exceptionFormat "full"
+    }
+}
