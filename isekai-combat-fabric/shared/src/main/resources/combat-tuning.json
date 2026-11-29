@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0-wp1",
+  "bladeCapsuleRadius": 0.15,
+  "sweepMaxSubstepDistance": 0.08,
+  "maxLagRewindTicks": 3,
+  "wallHitExtraRecoveryTicks": 4,
+  "swordBaseDamage": 6.0,
+  "motions": {
+    "slash_1": {
+      "damageMultiplier": 1.0
+    },
+    "thrust": {
+      "damageMultiplier": 1.1,
+      "thrustTipOnly": true
+    }
+  }
+}

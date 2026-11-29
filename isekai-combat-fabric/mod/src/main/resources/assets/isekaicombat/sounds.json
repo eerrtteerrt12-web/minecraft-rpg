@@ -1,0 +1,194 @@
+{
+ "cross_counter": {
+  "sounds": [
+   {
+    "name": "isekaicombat:cross_counter"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.cross_counter"
+ },
+ "dash_push_off": {
+  "sounds": [
+   {
+    "name": "isekaicombat:dash_push_off"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.dash_push_off"
+ },
+ "flesh_cut": {
+  "sounds": [
+   {
+    "name": "isekaicombat:flesh_cut"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.flesh_cut"
+ },
+ "golem_armor_break": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_armor_break"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_armor_break"
+ },
+ "golem_armor_scrape": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_armor_scrape"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_armor_scrape"
+ },
+ "golem_collapse": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_collapse"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_collapse"
+ },
+ "golem_footstep": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_footstep"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_footstep"
+ },
+ "golem_joint_creak": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_joint_creak"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_joint_creak"
+ },
+ "golem_molten_boil": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_molten_boil"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_molten_boil"
+ },
+ "golem_roar": {
+  "sounds": [
+   {
+    "name": "isekaicombat:golem_roar"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.golem_roar"
+ },
+ "ground_shockwave": {
+  "sounds": [
+   {
+    "name": "isekaicombat:ground_shockwave"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.ground_shockwave"
+ },
+ "guard_block": {
+  "sounds": [
+   {
+    "name": "isekaicombat:guard_block"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.guard_block"
+ },
+ "guard_break": {
+  "sounds": [
+   {
+    "name": "isekaicombat:guard_break"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.guard_break"
+ },
+ "parry_glance": {
+  "sounds": [
+   {
+    "name": "isekaicombat:parry_glance"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.parry_glance"
+ },
+ "parry_normal": {
+  "sounds": [
+   {
+    "name": "isekaicombat:parry_normal"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.parry_normal"
+ },
+ "parry_strong": {
+  "sounds": [
+   {
+    "name": "isekaicombat:parry_strong"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.parry_strong"
+ },
+ "roll_cloth": {
+  "sounds": [
+   {
+    "name": "isekaicombat:roll_cloth"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.roll_cloth"
+ },
+ "swing_heavy": {
+  "sounds": [
+   {
+    "name": "isekaicombat:swing_heavy"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.swing_heavy"
+ },
+ "swing_light": {
+  "sounds": [
+   {
+    "name": "isekaicombat:swing_light"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.swing_light"
+ },
+ "sword_draw": {
+  "sounds": [
+   {
+    "name": "isekaicombat:sword_draw"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.sword_draw"
+ },
+ "ui_click": {
+  "sounds": [
+   {
+    "name": "isekaicombat:ui_click"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.ui_click"
+ },
+ "ui_skill_learn": {
+  "sounds": [
+   {
+    "name": "isekaicombat:ui_skill_learn"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.ui_skill_learn"
+ },
+ "ui_stat_invest": {
+  "sounds": [
+   {
+    "name": "isekaicombat:ui_stat_invest"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.ui_stat_invest"
+ },
+ "ui_tab": {
+  "sounds": [
+   {
+    "name": "isekaicombat:ui_tab"
+   }
+  ],
+  "subtitle": "subtitles.isekaicombat.ui_tab"
+ }
+}

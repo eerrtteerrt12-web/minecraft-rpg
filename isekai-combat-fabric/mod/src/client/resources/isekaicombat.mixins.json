@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.isekai.combat.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "EntityLookMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityRendererMixin",
+    "HeldItemRendererMixin",
+    "InputAccessor",
+    "KeyBindingAccessor",
+    "KeyBindingMixin",
+    "KeyboardInputMixin",
+    "KeyboardMixin",
+    "MinecraftClientMixin",
+    "MouseMixin",
+    "MusicTrackerMixin",
+    "PlayerEntityModelMixin",
+    "PlayerEntityRendererMixin",
+    "ToastManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

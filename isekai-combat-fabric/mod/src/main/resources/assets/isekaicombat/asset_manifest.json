@@ -1,0 +1,795 @@
+[
+ {
+  "id": "UI-01",
+  "file": "textures/gui/hud/ui_01_rail_top_left.png",
+  "size": [
+   293,
+   34
+  ],
+  "note": "막대 레일 top left, 안쪽 홈 70x5 GUI. 레일 두께 1 GUI. 그림자·외곽선 포함 크롭"
+ },
+ {
+  "id": "UI-0x",
+  "file": "textures/gui/hud/ui_03_hp_fill.png",
+  "size": [
+   281,
+   21
+  ],
+  "note": "hp 채움 전체 길이(안쪽 홈 모양 그대로). 코드는 보석 쪽부터 비율만큼 잘라 그림"
+ },
+ {
+  "id": "UI-03",
+  "file": "textures/gui/hud/ui_03_hp_trail.png",
+  "size": [
+   281,
+   21
+  ],
+  "note": "체력 잔상"
+ },
+ {
+  "id": "UI-01",
+  "file": "textures/gui/hud/ui_01_rail_bottom_left.png",
+  "size": [
+   277,
+   30
+  ],
+  "note": "막대 레일 bottom left, 안쪽 홈 66x4 GUI. 레일 두께 1 GUI. 그림자·외곽선 포함 크롭"
+ },
+ {
+  "id": "UI-0x",
+  "file": "textures/gui/hud/ui_04_stamina_fill.png",
+  "size": [
+   265,
+   17
+  ],
+  "note": "st 채움 전체 길이(안쪽 홈 모양 그대로). 코드는 보석 쪽부터 비율만큼 잘라 그림"
+ },
+ {
+  "id": "UI-04",
+  "file": "textures/gui/hud/ui_04_stamina_exhausted.png",
+  "size": [
+   265,
+   17
+  ],
+  "note": "기력 고갈(잿빛)"
+ },
+ {
+  "id": "UI-01",
+  "file": "textures/gui/hud/ui_01_rail_top_right.png",
+  "size": [
+   293,
+   34
+  ],
+  "note": "막대 레일 top right, 안쪽 홈 70x5 GUI. 레일 두께 1 GUI. 그림자·외곽선 포함 크롭"
+ },
+ {
+  "id": "UI-0x",
+  "file": "textures/gui/hud/ui_02_defense_fill.png",
+  "size": [
+   281,
+   21
+  ],
+  "note": "df 채움 전체 길이(안쪽 홈 모양 그대로). 코드는 보석 쪽부터 비율만큼 잘라 그림"
+ },
+ {
+  "id": "UI-01",
+  "file": "textures/gui/hud/ui_01_rail_bottom_right.png",
+  "size": [
+   277,
+   30
+  ],
+  "note": "막대 레일 bottom right, 안쪽 홈 66x4 GUI. 레일 두께 1 GUI. 그림자·외곽선 포함 크롭"
+ },
+ {
+  "id": "UI-0x",
+  "file": "textures/gui/hud/ui_05_stagger_fill.png",
+  "size": [
+   265,
+   17
+  ],
+  "note": "sg 채움 전체 길이(안쪽 홈 모양 그대로). 코드는 보석 쪽부터 비율만큼 잘라 그림"
+ },
+ {
+  "id": "UI-06",
+  "file": "textures/gui/hud/ui_06_gear_gem.png",
+  "size": [
+   81,
+   82
+  ],
+  "note": "기어 보석(숫자 없음). 왼쪽 반 = 속도, 오른쪽 반 = 힘. 숫자는 코드"
+ },
+ {
+  "id": "UI-06b",
+  "file": "textures/gui/hud/ui_06b_finial_left.png",
+  "size": [
+   49,
+   62
+  ],
+  "note": "막대 끝장식"
+ },
+ {
+  "id": "UI-06b",
+  "file": "textures/gui/hud/ui_06b_finial_right.png",
+  "size": [
+   49,
+   62
+  ],
+  "note": "막대 끝장식"
+ },
+ {
+  "id": "UI-11",
+  "file": "textures/gui/hud/ui_11_quick_slot.png",
+  "size": [
+   77,
+   77
+  ],
+  "note": "퀵 아이템 칸 17x17 GUI (가운데 반투명)"
+ },
+ {
+  "id": "UI-11",
+  "file": "textures/gui/hud/ui_11_cooldown_frame.png",
+  "size": [
+   72,
+   73
+  ],
+  "note": "쿨타임 아이콘 틀 16x16 GUI"
+ },
+ {
+  "id": "UI-11b",
+  "file": "textures/gui/hud/ui_11b_arrow_left.png",
+  "size": [
+   21,
+   30
+  ],
+  "note": "퀵 아이템 넘김 화살표"
+ },
+ {
+  "id": "UI-11b",
+  "file": "textures/gui/hud/ui_11b_arrow_right.png",
+  "size": [
+   21,
+   30
+  ],
+  "note": "퀵 아이템 넘김 화살표"
+ },
+ {
+  "id": "UI-07",
+  "file": "textures/gui/hud/ui_07_crosshair.png",
+  "size": [
+   60,
+   60
+  ],
+  "note": "조준점 15x15 GUI"
+ },
+ {
+  "id": "UI-08",
+  "file": "textures/gui/hud/ui_08_crosshair_broken.png",
+  "size": [
+   60,
+   60
+  ],
+  "note": "임계 경직 조준점"
+ },
+ {
+  "id": "UI-09",
+  "file": "textures/gui/hud/ui_09_cross_counter_ring.png",
+  "size": [
+   128,
+   128
+  ],
+  "note": "크로스 카운터 고리. 크기 줄이기는 코드"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_left_normal.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 left normal"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_left_lit.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 left lit"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_left_locked.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 left locked"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_straight_normal.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 straight normal"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_straight_lit.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 straight lit"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_straight_locked.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 straight locked"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_right_normal.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 right normal"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_right_lit.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 right lit"
+ },
+ {
+  "id": "UI-10",
+  "file": "textures/gui/hud/ui_10_form_right_locked.png",
+  "size": [
+   48,
+   48
+  ],
+  "note": "초고속 베기 형태 선택 right locked"
+ },
+ {
+  "id": "IC-01",
+  "file": "textures/gui/icons/ic_01_sword_mastery.png",
+  "size": [
+   64,
+   64
+  ],
+  "note": "검류 숙련(패시브)"
+ },
+ {
+  "id": "IC-02",
+  "file": "textures/gui/icons/ic_02_chogosok_slash.png",
+  "size": [
+   64,
+   64
+  ],
+  "note": "초고속 베기"
+ },
+ {
+  "id": "IC-03",
+  "file": "textures/gui/icons/ic_03_forward_thrust.png",
+  "size": [
+   64,
+   64
+  ],
+  "note": "전진 찌르기"
+ },
+ {
+  "id": "IC-04",
+  "file": "textures/gui/icons/ic_04_tip_recovery.png",
+  "size": [
+   64,
+   64
+  ],
+  "note": "검끝 회수"
+ },
+ {
+  "id": "IC-1x",
+  "file": "textures/gui/icons/ic_10_shell_head_4states.png",
+  "size": [
+   224,
+   56
+  ],
+  "note": "골렘 머리 외피 4단계(멀쩡/긁힘/금감/파괴), 14x14 GUI씩 가로 4칸"
+ },
+ {
+  "id": "IC-1x",
+  "file": "textures/gui/icons/ic_11_shell_chest_4states.png",
+  "size": [
+   224,
+   56
+  ],
+  "note": "골렘 가슴 외피 4단계(멀쩡/긁힘/금감/파괴), 14x14 GUI씩 가로 4칸"
+ },
+ {
+  "id": "IC-1x",
+  "file": "textures/gui/icons/ic_12_shell_left_arm_4states.png",
+  "size": [
+   224,
+   56
+  ],
+  "note": "골렘 왼팔 외피 4단계(멀쩡/긁힘/금감/파괴), 14x14 GUI씩 가로 4칸"
+ },
+ {
+  "id": "IC-1x",
+  "file": "textures/gui/icons/ic_13_shell_right_arm_4states.png",
+  "size": [
+   224,
+   56
+  ],
+  "note": "골렘 오른팔 외피 4단계(멀쩡/긁힘/금감/파괴), 14x14 GUI씩 가로 4칸"
+ },
+ {
+  "id": "IC-1x",
+  "file": "textures/gui/icons/ic_14_shell_legs_4states.png",
+  "size": [
+   224,
+   56
+  ],
+  "note": "골렘 다리 외피 4단계(멀쩡/긁힘/금감/파괴), 14x14 GUI씩 가로 4칸"
+ },
+ {
+  "id": "UI-13",
+  "file": "textures/gui/boss/ui_13_boss_bar_frame.png",
+  "size": [
+   1069,
+   66
+  ],
+  "note": "보스 체력 막대 틀 240x8 GUI, 60%·30% 금 쇠못"
+ },
+ {
+  "id": "UI-13",
+  "file": "textures/gui/boss/ui_13_boss_bar_fill.png",
+  "size": [
+   960,
+   32
+  ],
+  "note": "보스 체력 채움"
+ },
+ {
+  "id": "UI-12",
+  "file": "textures/gui/boss/ui_12_boss_title.png",
+  "size": [
+   363,
+   83
+  ],
+  "note": "보스 이름 글자(임시: 일반 글꼴)"
+ },
+ {
+  "id": "UI-12",
+  "file": "textures/gui/boss/ui_12_phase_1.png",
+  "size": [
+   156,
+   60
+  ],
+  "note": "페이즈 글자"
+ },
+ {
+  "id": "UI-12",
+  "file": "textures/gui/boss/ui_12_phase_2.png",
+  "size": [
+   156,
+   59
+  ],
+  "note": "페이즈 글자"
+ },
+ {
+  "id": "UI-12",
+  "file": "textures/gui/boss/ui_12_phase_3.png",
+  "size": [
+   156,
+   60
+  ],
+  "note": "페이즈 글자"
+ },
+ {
+  "id": "UI-20",
+  "file": "textures/gui/screen/ui_20_status_panel.png",
+  "size": [
+   1614,
+   974
+  ],
+  "note": "상태창 바탕(9분할 권장: 모서리 16 GUI)"
+ },
+ {
+  "id": "UI-30",
+  "file": "textures/gui/screen/ui_30_training_panel.png",
+  "size": [
+   1614,
+   974
+  ],
+  "note": "훈련장 메뉴 바탕(붉은 기)"
+ },
+ {
+  "id": "UI-31",
+  "file": "textures/gui/screen/ui_31_button_normal.png",
+  "size": [
+   324,
+   77
+  ],
+  "note": "버튼 80x18 GUI normal"
+ },
+ {
+  "id": "UI-31",
+  "file": "textures/gui/screen/ui_31_button_hover.png",
+  "size": [
+   324,
+   77
+  ],
+  "note": "버튼 80x18 GUI hover"
+ },
+ {
+  "id": "UI-31",
+  "file": "textures/gui/screen/ui_31_button_pressed.png",
+  "size": [
+   324,
+   77
+  ],
+  "note": "버튼 80x18 GUI pressed"
+ },
+ {
+  "id": "UI-31",
+  "file": "textures/gui/screen/ui_31_button_disabled.png",
+  "size": [
+   324,
+   77
+  ],
+  "note": "버튼 80x18 GUI disabled"
+ },
+ {
+  "id": "UI-21",
+  "file": "textures/gui/screen/ui_21_tab_normal.png",
+  "size": [
+   285,
+   70
+  ],
+  "note": "탭 70x16 GUI normal"
+ },
+ {
+  "id": "UI-21",
+  "file": "textures/gui/screen/ui_21_tab_selected.png",
+  "size": [
+   285,
+   70
+  ],
+  "note": "탭 70x16 GUI selected"
+ },
+ {
+  "id": "UI-21",
+  "file": "textures/gui/screen/ui_21_tab_hover.png",
+  "size": [
+   285,
+   70
+  ],
+  "note": "탭 70x16 GUI hover"
+ },
+ {
+  "id": "UI-32",
+  "file": "textures/gui/screen/ui_32_slider_track.png",
+  "size": [
+   484,
+   29
+  ],
+  "note": "슬라이더 홈 120x6 GUI"
+ },
+ {
+  "id": "UI-32",
+  "file": "textures/gui/screen/ui_32_slider_knob.png",
+  "size": [
+   28,
+   53
+  ],
+  "note": "슬라이더 손잡이"
+ },
+ {
+  "id": "UI-33",
+  "file": "textures/gui/screen/ui_33_toggle_on.png",
+  "size": [
+   100,
+   53
+  ],
+  "note": "토글 on"
+ },
+ {
+  "id": "UI-33",
+  "file": "textures/gui/screen/ui_33_toggle_off.png",
+  "size": [
+   100,
+   53
+  ],
+  "note": "토글 off"
+ },
+ {
+  "id": "UI-14",
+  "file": "textures/gui/hud/ui_14_hit_vignette.png",
+  "size": [
+   1920,
+   1080
+  ],
+  "note": "피격 번짐(가운데 투명)"
+ },
+ {
+  "id": "W-01b",
+  "file": "textures/item/w01_apprentice_sword_icon.png",
+  "size": [
+   32,
+   32
+  ],
+  "note": "견습 직검 가방 아이콘 32x32"
+ },
+ {
+  "id": "IT-01",
+  "file": "textures/item/it01_class_change_scroll.png",
+  "size": [
+   32,
+   32
+  ],
+  "note": "전직서 32x32"
+ },
+ {
+  "id": "IT-04",
+  "file": "textures/item/it04_healing_potion.png",
+  "size": [
+   32,
+   32
+  ],
+  "note": "치유 물약 32x32"
+ },
+ {
+  "id": "W-02",
+  "file": "textures/item/w02_scabbard_icon.png",
+  "size": [
+   32,
+   32
+  ],
+  "note": "칼집 아이콘 32x32"
+ },
+ {
+  "id": "IT-02",
+  "file": "textures/item/it02_golem_heart_shard.png",
+  "size": [
+   32,
+   32
+  ],
+  "note": "골렘 심장 조각(보상) 32x32"
+ },
+ {
+  "id": "IT-03",
+  "file": "textures/item/it03_golem_core.png",
+  "size": [
+   32,
+   32
+  ],
+  "note": "골렘 핵(보상) 32x32"
+ },
+ {
+  "id": "W-01c",
+  "file": "textures/item/w01_apprentice_sword_model.png",
+  "size": [
+   64,
+   64
+  ],
+  "note": "검 3D 모델 텍스처 64x64. 영역은 manifest의 uv_regions",
+  "uv_regions": {
+   "blade": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 48
+   },
+   "blade_edge": {
+    "x": 8,
+    "y": 0,
+    "w": 4,
+    "h": 48
+   },
+   "guard": {
+    "x": 16,
+    "y": 0,
+    "w": 24,
+    "h": 6
+   },
+   "grip": {
+    "x": 16,
+    "y": 8,
+    "w": 8,
+    "h": 32
+   },
+   "pommel": {
+    "x": 28,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   }
+  }
+ },
+ {
+  "id": "B-01",
+  "file": "textures/entity/b01_hamlet_iron_golem.png",
+  "size": [
+   128,
+   128
+  ],
+  "note": "골렘 텍스처 128x128 아틀라스. 영역은 uv_regions (모델은 코드에서 영역에 맞춰 UV 지정)",
+  "uv_regions": {
+   "iron_plate": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "iron_plate_b": {
+    "x": 32,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "chest_core": {
+    "x": 64,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "head_front": {
+    "x": 96,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "head_side": {
+    "x": 112,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "arm": {
+    "x": 0,
+    "y": 32,
+    "w": 32,
+    "h": 32
+   },
+   "fist": {
+    "x": 32,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "leg": {
+    "x": 48,
+    "y": 32,
+    "w": 32,
+    "h": 32
+   },
+   "rust_trim": {
+    "x": 80,
+    "y": 32,
+    "w": 48,
+    "h": 8
+   },
+   "molten_crack": {
+    "x": 80,
+    "y": 40,
+    "w": 48,
+    "h": 24
+   },
+   "eyes": {
+    "x": 0,
+    "y": 64,
+    "w": 16,
+    "h": 8
+   }
+  }
+ },
+ {
+  "id": "D-01",
+  "file": "textures/entity/d01_training_dummy.png",
+  "size": [
+   64,
+   64
+  ],
+  "note": "허수아비 텍스처 64x64 (왼쪽 절반 짚, 오른쪽 절반 나무)"
+ },
+ {
+  "id": "FX-01",
+  "file": "textures/fx/fx_01_blade_trail.png",
+  "size": [
+   128,
+   32
+  ],
+  "note": "칼날 궤적 리본(왼쪽 투명 → 오른쪽 진함)"
+ },
+ {
+  "id": "FX-02",
+  "file": "textures/fx/fx_02_metal_sparks.png",
+  "size": [
+   256,
+   64
+  ],
+  "note": "쇠 불꽃 (4프레임 가로)"
+ },
+ {
+  "id": "FX-03",
+  "file": "textures/fx/fx_03_blood.png",
+  "size": [
+   256,
+   64
+  ],
+  "note": "피 튐 (4프레임 가로)"
+ },
+ {
+  "id": "FX-04",
+  "file": "textures/fx/fx_04_parry_ring.png",
+  "size": [
+   128,
+   128
+  ],
+  "note": "패링 충돌 고리"
+ },
+ {
+  "id": "FX-05",
+  "file": "textures/fx/fx_05_cross_counter_flash.png",
+  "size": [
+   128,
+   128
+  ],
+  "note": "크로스 카운터 금빛"
+ },
+ {
+  "id": "FX-06",
+  "file": "textures/fx/fx_06_telegraph_band.png",
+  "size": [
+   128,
+   32
+  ],
+  "note": "공격 예고 띠(채워지는 방향 왼→오)"
+ },
+ {
+  "id": "FX-07",
+  "file": "textures/fx/fx_07_dust.png",
+  "size": [
+   256,
+   64
+  ],
+  "note": "먼지·흙 (4프레임 가로)"
+ },
+ {
+  "id": "FX-08",
+  "file": "textures/fx/fx_08_molten.png",
+  "size": [
+   256,
+   64
+  ],
+  "note": "쇳물 튐 (4프레임 가로)"
+ },
+ {
+  "id": "FX-09",
+  "file": "textures/fx/fx_09_shockwave_ring.png",
+  "size": [
+   128,
+   128
+  ],
+  "note": "충격파 고리(코드가 키움)"
+ },
+ {
+  "id": "FX-10",
+  "file": "textures/fx/fx_10_shell_shards.png",
+  "size": [
+   256,
+   64
+  ],
+  "note": "외피 파편 (4프레임 가로)"
+ }
+]
