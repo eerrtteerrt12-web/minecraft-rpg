@@ -1,0 +1,83 @@
+<div id="hamlet-layout">
+  <div class="site" role="img" aria-label="160×128블록 촌락 초안. 여섯 농가와 각 집의 밭이 굽은 길을 따라 듬성듬성 놓여 있습니다. 위쪽은 뒷산, 아래쪽은 열린 평야입니다.">
+    <svg viewBox="0 0 160 128" aria-hidden="true">
+      <path class="woods" d="M0 0H160V27L147 24 133 30 117 23 104 28 86 22 69 30 55 24 39 31 20 24 0 31Z" />
+      <path class="ridge" d="M14 0H139L116 15 98 10 83 19 62 13 43 20 29 12Z" />
+      <path class="main-road" d="M0 89C15 84 22 74 35 77C55 82 64 68 82 63C106 55 116 82 136 69Q151 65 160 55" />
+      <path class="lanes" d="M60 73Q49 65 48 54Q49 38 45 27L42 21 M96 64Q101 78 97 91Q95 104 78 105Q60 108 46 92L40 78 M111 67Q121 62 120 53L113 42 M36 77L28 64 M49 47L53 41 M97 90L89 93 M120 73L127 77" />
+      <g transform="translate(23 56) rotate(-13)">
+        <path class="field" d="M-14 -13L-4 -16 1 -4 -13 0Z" />
+        <rect class="home" x="-3" y="-4" width="9" height="7" />
+        <rect class="shed" x="6" y="-6" width="4" height="3" />
+      </g>
+      <g transform="translate(57 37) rotate(11)">
+        <path class="field" d="M5 -5L18 -7 20 5 5 7Z" />
+        <rect class="home" x="-4" y="-4" width="9" height="7" />
+      </g>
+      <g transform="translate(109 39) rotate(-21)">
+        <path class="field" d="M7 -7L19 -9 20 5 9 7Z" />
+        <rect class="home" x="-6" y="-3" width="11" height="7" />
+        <rect class="shed" x="-5" y="5" width="5" height="3" />
+      </g>
+      <g transform="translate(133 82) rotate(18)">
+        <path class="field" d="M-9 5L5 6 4 16 -10 15Z" />
+        <rect class="home" x="-5" y="-4" width="10" height="6" />
+      </g>
+      <g transform="translate(84 94) rotate(-8)">
+        <path class="field" d="M-20 -6L-8 -8 -8 4 -20 6Z" />
+        <rect class="home" x="-6" y="-4" width="10" height="7" />
+        <rect class="shed" x="-3" y="4" width="4" height="3" />
+      </g>
+      <g transform="translate(45 100) rotate(24)">
+        <path class="field" d="M-7 4L8 5 10 16 -10 14Z" />
+        <rect class="home" x="-5" y="-4" width="9" height="7" />
+      </g>
+      <circle class="well" cx="72" cy="71" r="1.5" />
+      <circle class="arrival" cx="11" cy="84" r="1.5" />
+    </svg>
+    <span class="name mountain-name">큰 뒷산</span>
+    <span class="name arrival-name">첫 소환</span>
+    <span class="name road-name">도시 방향 →</span>
+    <span class="name plains-name">평야</span>
+    <span class="scale text-small">20블록</span>
+  </div>
+  <div class="key text-small" aria-hidden="true">■ 농가　▧ 가구별 밭　● 우물</div>
+</div>
+<style>
+  #hamlet-layout .site {
+    --earth: color-mix(in srgb, var(--orange) 49%, var(--background));
+    --grass: color-mix(in srgb, var(--green) 8%, var(--background));
+    position: relative;
+    width: min(100%, 36rem);
+    aspect-ratio: 5 / 4;
+    margin-inline: auto;
+    background: var(--grass);
+    color: var(--foreground);
+  }
+  #hamlet-layout svg { display: block; width: 100%; height: 100%; }
+  #hamlet-layout .woods { fill: color-mix(in srgb, var(--green) 30%, var(--background)); }
+  #hamlet-layout .ridge { fill: color-mix(in srgb, var(--muted-foreground) 22%, var(--background)); }
+  #hamlet-layout .main-road, #hamlet-layout .lanes { stroke: var(--earth); fill: none; stroke-linecap: round; }
+  #hamlet-layout .main-road { stroke-width: 4; }
+  #hamlet-layout .lanes { stroke-width: 1.5; }
+  #hamlet-layout .field { fill: color-mix(in srgb, var(--green) 41%, var(--background)); }
+  #hamlet-layout .home { fill: var(--muted-foreground); }
+  #hamlet-layout .shed { fill: color-mix(in srgb, var(--muted-foreground) 65%, var(--background)); }
+  #hamlet-layout .well { fill: var(--blue); }
+  #hamlet-layout .arrival { fill: var(--foreground); }
+  #hamlet-layout .name { position: absolute; white-space: nowrap; font-weight: 500; }
+  #hamlet-layout .mountain-name { left: 48%; top: 8%; transform: translateX(-50%); }
+  #hamlet-layout .arrival-name { left: 3%; top: 70%; }
+  #hamlet-layout .road-name { right: 3%; top: 34%; }
+  #hamlet-layout .plains-name { right: 6%; bottom: 8%; }
+  #hamlet-layout .scale {
+    position: absolute;
+    left: 5%;
+    bottom: 5%;
+    width: 12.5%;
+    white-space: nowrap;
+    color: var(--muted-foreground);
+    border-block-end: 1px solid currentColor;
+  }
+  #hamlet-layout .key { text-align: center; margin-top: 0.4rem; }
+</style>

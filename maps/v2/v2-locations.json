@@ -1,0 +1,3410 @@
+{
+  "world": "world_three_continents_v2",
+  "scale": "1:32",
+  "width": 1800,
+  "depth": 1280,
+  "pixels_to_blocks": 1,
+  "map_origin": {
+    "x": 0,
+    "z": 0
+  },
+  "axis": {
+    "right": "positive_x",
+    "down": "positive_z"
+  },
+  "trunk_road": {
+    "waypoints": [
+      "k01-capital-1",
+      "k01-metropolis-1",
+      "k04-metropolis-1",
+      "k02-capital-1",
+      "test-hamlet",
+      "river-pass",
+      "k05-capital-1",
+      "k05-city-1"
+    ],
+    "length_px": 1116.82,
+    "polyline": [
+      [
+        175,
+        645
+      ],
+      [
+        179,
+        649
+      ],
+      [
+        183,
+        654
+      ],
+      [
+        185,
+        660
+      ],
+      [
+        189,
+        667
+      ],
+      [
+        193,
+        672
+      ],
+      [
+        199,
+        672
+      ],
+      [
+        205,
+        671
+      ],
+      [
+        213,
+        671
+      ],
+      [
+        220,
+        672
+      ],
+      [
+        225,
+        676
+      ],
+      [
+        223,
+        672
+      ],
+      [
+        220,
+        668
+      ],
+      [
+        221,
+        664
+      ],
+      [
+        222,
+        660
+      ],
+      [
+        222,
+        656
+      ],
+      [
+        224,
+        651
+      ],
+      [
+        225,
+        647
+      ],
+      [
+        226,
+        642
+      ],
+      [
+        226,
+        636
+      ],
+      [
+        226,
+        630
+      ],
+      [
+        225,
+        624
+      ],
+      [
+        226,
+        617
+      ],
+      [
+        225,
+        610
+      ],
+      [
+        227,
+        603
+      ],
+      [
+        230,
+        596
+      ],
+      [
+        234,
+        590
+      ],
+      [
+        238,
+        586
+      ],
+      [
+        242,
+        584
+      ],
+      [
+        247,
+        584
+      ],
+      [
+        252,
+        584
+      ],
+      [
+        257,
+        584
+      ],
+      [
+        263,
+        585
+      ],
+      [
+        274,
+        594
+      ],
+      [
+        279,
+        599
+      ],
+      [
+        284,
+        599
+      ],
+      [
+        289,
+        599
+      ],
+      [
+        294,
+        598
+      ],
+      [
+        299,
+        599
+      ],
+      [
+        304,
+        599
+      ],
+      [
+        309,
+        599
+      ],
+      [
+        314,
+        604
+      ],
+      [
+        315,
+        605
+      ],
+      [
+        320,
+        605
+      ],
+      [
+        325,
+        607
+      ],
+      [
+        330,
+        610
+      ],
+      [
+        335,
+        613
+      ],
+      [
+        340,
+        615
+      ],
+      [
+        345,
+        617
+      ],
+      [
+        350,
+        620
+      ],
+      [
+        355,
+        619
+      ],
+      [
+        360,
+        621
+      ],
+      [
+        365,
+        622
+      ],
+      [
+        371,
+        613
+      ],
+      [
+        376,
+        614
+      ],
+      [
+        381,
+        613
+      ],
+      [
+        386,
+        614
+      ],
+      [
+        391,
+        619
+      ],
+      [
+        396,
+        621
+      ],
+      [
+        400,
+        624
+      ],
+      [
+        405,
+        629
+      ],
+      [
+        410,
+        627
+      ],
+      [
+        411,
+        627
+      ],
+      [
+        412,
+        628
+      ],
+      [
+        413,
+        628
+      ],
+      [
+        414,
+        628
+      ],
+      [
+        415,
+        628
+      ],
+      [
+        419,
+        639
+      ],
+      [
+        424,
+        641
+      ],
+      [
+        428,
+        643
+      ],
+      [
+        433,
+        643
+      ],
+      [
+        439,
+        641
+      ],
+      [
+        444,
+        639
+      ],
+      [
+        449,
+        636
+      ],
+      [
+        455,
+        633
+      ],
+      [
+        460,
+        630
+      ],
+      [
+        465,
+        629
+      ],
+      [
+        471,
+        629
+      ],
+      [
+        476,
+        627
+      ],
+      [
+        481,
+        626
+      ],
+      [
+        486,
+        626
+      ],
+      [
+        491,
+        627
+      ],
+      [
+        496,
+        628
+      ],
+      [
+        501,
+        630
+      ],
+      [
+        505,
+        632
+      ],
+      [
+        510,
+        634
+      ],
+      [
+        515,
+        635
+      ],
+      [
+        520,
+        635
+      ],
+      [
+        525,
+        634
+      ],
+      [
+        530,
+        634
+      ],
+      [
+        531,
+        633
+      ],
+      [
+        532,
+        633
+      ],
+      [
+        533,
+        633
+      ],
+      [
+        534,
+        633
+      ],
+      [
+        535,
+        633
+      ],
+      [
+        540,
+        632
+      ],
+      [
+        545,
+        630
+      ],
+      [
+        550,
+        630
+      ],
+      [
+        555,
+        629
+      ],
+      [
+        560,
+        624
+      ],
+      [
+        565,
+        620
+      ],
+      [
+        569,
+        617
+      ],
+      [
+        574,
+        615
+      ],
+      [
+        579,
+        615
+      ],
+      [
+        585,
+        627
+      ],
+      [
+        586,
+        627
+      ],
+      [
+        587,
+        627
+      ],
+      [
+        588,
+        627
+      ],
+      [
+        589,
+        627
+      ],
+      [
+        590,
+        628
+      ],
+      [
+        595,
+        628
+      ],
+      [
+        600,
+        631
+      ],
+      [
+        605,
+        628
+      ],
+      [
+        610,
+        634
+      ],
+      [
+        615,
+        633
+      ],
+      [
+        620,
+        630
+      ],
+      [
+        625,
+        628
+      ],
+      [
+        630,
+        628
+      ],
+      [
+        635,
+        627
+      ],
+      [
+        640,
+        625
+      ],
+      [
+        644,
+        623
+      ],
+      [
+        649,
+        621
+      ],
+      [
+        654,
+        620
+      ],
+      [
+        659,
+        620
+      ],
+      [
+        664,
+        621
+      ],
+      [
+        669,
+        623
+      ],
+      [
+        675,
+        626
+      ],
+      [
+        680,
+        630
+      ],
+      [
+        686,
+        630
+      ],
+      [
+        691,
+        630
+      ],
+      [
+        697,
+        631
+      ],
+      [
+        702,
+        632
+      ],
+      [
+        707,
+        628
+      ],
+      [
+        711,
+        626
+      ],
+      [
+        716,
+        622
+      ],
+      [
+        720,
+        619
+      ],
+      [
+        725,
+        615
+      ],
+      [
+        729,
+        611
+      ],
+      [
+        734,
+        609
+      ],
+      [
+        739,
+        608
+      ],
+      [
+        744,
+        606
+      ],
+      [
+        749,
+        607
+      ],
+      [
+        755,
+        609
+      ],
+      [
+        760,
+        610
+      ],
+      [
+        761,
+        610
+      ],
+      [
+        762,
+        610
+      ],
+      [
+        763,
+        610
+      ],
+      [
+        764,
+        610
+      ],
+      [
+        765,
+        609
+      ],
+      [
+        770,
+        611
+      ],
+      [
+        775,
+        612
+      ],
+      [
+        780,
+        610
+      ],
+      [
+        785,
+        610
+      ],
+      [
+        790,
+        609
+      ],
+      [
+        791,
+        608
+      ],
+      [
+        792,
+        607
+      ],
+      [
+        793,
+        607
+      ],
+      [
+        794,
+        606
+      ],
+      [
+        795,
+        606
+      ],
+      [
+        800,
+        600
+      ],
+      [
+        805,
+        600
+      ],
+      [
+        810,
+        601
+      ],
+      [
+        815,
+        602
+      ],
+      [
+        820,
+        603
+      ],
+      [
+        825,
+        605
+      ],
+      [
+        830,
+        606
+      ],
+      [
+        835,
+        609
+      ],
+      [
+        840,
+        609
+      ],
+      [
+        845,
+        610
+      ],
+      [
+        850,
+        599
+      ],
+      [
+        856,
+        611
+      ],
+      [
+        860,
+        598
+      ],
+      [
+        865,
+        597
+      ],
+      [
+        866,
+        597
+      ],
+      [
+        867,
+        597
+      ],
+      [
+        868,
+        596
+      ],
+      [
+        869,
+        596
+      ],
+      [
+        870,
+        597
+      ],
+      [
+        875,
+        596
+      ],
+      [
+        880,
+        595
+      ],
+      [
+        885,
+        596
+      ],
+      [
+        890,
+        597
+      ],
+      [
+        895,
+        597
+      ],
+      [
+        896,
+        598
+      ],
+      [
+        897,
+        598
+      ],
+      [
+        898,
+        597
+      ],
+      [
+        899,
+        597
+      ],
+      [
+        900,
+        597
+      ],
+      [
+        901,
+        598
+      ],
+      [
+        902,
+        599
+      ],
+      [
+        903,
+        599
+      ],
+      [
+        904,
+        599
+      ],
+      [
+        905,
+        599
+      ],
+      [
+        910,
+        600
+      ],
+      [
+        915,
+        601
+      ],
+      [
+        916,
+        601
+      ],
+      [
+        917,
+        600
+      ],
+      [
+        918,
+        600
+      ],
+      [
+        919,
+        600
+      ],
+      [
+        920,
+        600
+      ],
+      [
+        925,
+        601
+      ],
+      [
+        930,
+        601
+      ],
+      [
+        931,
+        601
+      ],
+      [
+        932,
+        602
+      ],
+      [
+        933,
+        603
+      ],
+      [
+        934,
+        603
+      ],
+      [
+        935,
+        603
+      ],
+      [
+        940,
+        604
+      ],
+      [
+        945,
+        605
+      ],
+      [
+        950,
+        605
+      ],
+      [
+        951,
+        605
+      ],
+      [
+        952,
+        606
+      ],
+      [
+        953,
+        606
+      ],
+      [
+        954,
+        605
+      ],
+      [
+        955,
+        605
+      ],
+      [
+        956,
+        605
+      ],
+      [
+        957,
+        606
+      ],
+      [
+        958,
+        606
+      ],
+      [
+        959,
+        606
+      ],
+      [
+        960,
+        606
+      ],
+      [
+        965,
+        608
+      ],
+      [
+        966,
+        609
+      ],
+      [
+        967,
+        609
+      ],
+      [
+        968,
+        609
+      ],
+      [
+        969,
+        609
+      ],
+      [
+        970,
+        608
+      ],
+      [
+        975,
+        609
+      ],
+      [
+        980,
+        610
+      ],
+      [
+        985,
+        611
+      ],
+      [
+        990,
+        606
+      ],
+      [
+        995,
+        604
+      ],
+      [
+        1000,
+        601
+      ],
+      [
+        1005,
+        599
+      ],
+      [
+        1010,
+        598
+      ],
+      [
+        1011,
+        598
+      ],
+      [
+        1014,
+        593
+      ],
+      [
+        1017,
+        586
+      ],
+      [
+        1021,
+        582
+      ],
+      [
+        1025,
+        580
+      ],
+      [
+        1031,
+        579
+      ],
+      [
+        1038,
+        576
+      ],
+      [
+        1045,
+        574
+      ],
+      [
+        1052,
+        572
+      ],
+      [
+        1058,
+        571
+      ],
+      [
+        1062,
+        565
+      ],
+      [
+        1062,
+        562
+      ]
+    ]
+  },
+  "planned_routes": [
+    [
+      "k01-capital-1",
+      "k01-village-1"
+    ],
+    [
+      "k01-village-1",
+      "k01-village-2"
+    ],
+    [
+      "k01-village-2",
+      "k01-village-3"
+    ],
+    [
+      "k01-village-3",
+      "k01-metropolis-1"
+    ],
+    [
+      "k01-capital-1",
+      "k01-city-1"
+    ],
+    [
+      "k02-capital-1",
+      "k02-village-1"
+    ],
+    [
+      "k02-village-1",
+      "k02-metropolis-1"
+    ],
+    [
+      "k02-metropolis-1",
+      "k02-village-2"
+    ],
+    [
+      "k02-capital-1",
+      "k02-city-1"
+    ],
+    [
+      "k02-village-1",
+      "test-hamlet"
+    ],
+    [
+      "k03-capital-1",
+      "k03-village-1"
+    ],
+    [
+      "k03-capital-1",
+      "k03-city-1"
+    ],
+    [
+      "k03-capital-1",
+      "k03-metropolis-1"
+    ],
+    [
+      "k03-metropolis-1",
+      "k03-village-2"
+    ],
+    [
+      "k03-city-1",
+      "k03-village-3"
+    ],
+    [
+      "k04-capital-1",
+      "k04-village-2"
+    ],
+    [
+      "k04-village-2",
+      "k04-village-3"
+    ],
+    [
+      "k04-capital-1",
+      "k04-village-1"
+    ],
+    [
+      "k04-village-2",
+      "k04-city-1"
+    ],
+    [
+      "k04-village-3",
+      "k04-metropolis-1"
+    ],
+    [
+      "k05-capital-1",
+      "k05-village-3"
+    ],
+    [
+      "k05-capital-1",
+      "k05-city-1"
+    ],
+    [
+      "k05-city-1",
+      "k05-village-2"
+    ],
+    [
+      "k05-capital-1",
+      "k05-metropolis-1"
+    ],
+    [
+      "k05-metropolis-1",
+      "k05-village-1"
+    ],
+    [
+      "k06-capital-1",
+      "k06-village-1"
+    ],
+    [
+      "k06-capital-1",
+      "k06-village-2"
+    ],
+    [
+      "k06-village-1",
+      "k06-village-3"
+    ],
+    [
+      "k06-village-3",
+      "k06-city-1"
+    ],
+    [
+      "k06-village-3",
+      "k06-metropolis-1"
+    ],
+    [
+      "k07-capital-1",
+      "k07-city-1"
+    ],
+    [
+      "k07-capital-1",
+      "k07-village-1"
+    ],
+    [
+      "k07-capital-1",
+      "k07-village-2"
+    ],
+    [
+      "k07-capital-1",
+      "k07-metropolis-1"
+    ],
+    [
+      "k07-metropolis-1",
+      "k07-village-3"
+    ],
+    [
+      "k01-capital-1",
+      "k01-metropolis-1"
+    ],
+    [
+      "k01-metropolis-1",
+      "k04-metropolis-1"
+    ],
+    [
+      "k04-metropolis-1",
+      "k02-capital-1"
+    ],
+    [
+      "k02-capital-1",
+      "test-hamlet"
+    ],
+    [
+      "test-hamlet",
+      "river-pass"
+    ],
+    [
+      "river-pass",
+      "k05-capital-1"
+    ],
+    [
+      "k02-metropolis-1",
+      "south-border-post"
+    ],
+    [
+      "south-border-post",
+      "k03-metropolis-1"
+    ],
+    [
+      "river-pass",
+      "k06-metropolis-1"
+    ],
+    [
+      "k05-village-2",
+      "k06-city-1"
+    ],
+    [
+      "k05-metropolis-1",
+      "east-border-post"
+    ],
+    [
+      "east-border-post",
+      "k07-village-1"
+    ],
+    [
+      "k01-metropolis-1",
+      "west-border-post"
+    ],
+    [
+      "west-border-post",
+      "k04-metropolis-1"
+    ]
+  ],
+  "locations": [
+    {
+      "id": "k01-capital-1",
+      "name": "염등항",
+      "type": "capital",
+      "x": 175,
+      "y": 70,
+      "z": 645,
+      "kingdom": "K01",
+      "concept": "탈라사 해안연맹 수도. 초승달 내만의 자유 무역항.",
+      "teleport": true
+    },
+    {
+      "id": "k01-metropolis-1",
+      "name": "물문성",
+      "type": "metropolis",
+      "x": 225,
+      "y": 81,
+      "z": 676,
+      "kingdom": "K01",
+      "concept": "염등 피오르 강 수문과 해상 요새가 맞물린 대도시.",
+      "teleport": true
+    },
+    {
+      "id": "k01-city-1",
+      "name": "갈매기 나루",
+      "type": "city",
+      "x": 235,
+      "y": 79,
+      "z": 585,
+      "kingdom": "K01",
+      "concept": "칼바람 피오르 남안의 북방 항구 도시.",
+      "teleport": true
+    },
+    {
+      "id": "k01-village-1",
+      "name": "소금마당",
+      "type": "village",
+      "x": 170,
+      "y": 66,
+      "z": 697,
+      "kingdom": "K01",
+      "concept": "염전 석호를 관리하는 해안 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k01-village-2",
+      "name": "어망골",
+      "type": "village",
+      "x": 185,
+      "y": 75,
+      "z": 729,
+      "kingdom": "K01",
+      "concept": "남서 사취 안쪽의 어촌.",
+      "teleport": true
+    },
+    {
+      "id": "k01-village-3",
+      "name": "등불포",
+      "type": "village",
+      "x": 223,
+      "y": 79,
+      "z": 715,
+      "kingdom": "K01",
+      "concept": "연안 등대와 암초 안내선이 정박하는 포구 마을.",
+      "teleport": true
+    },
+    {
+      "id": "k02-capital-1",
+      "name": "해곡성",
+      "type": "capital",
+      "x": 540,
+      "y": 85,
+      "z": 632,
+      "kingdom": "K02",
+      "concept": "발렌티아 왕국 왕도 아우레움의 해곡성 왕성.",
+      "teleport": true
+    },
+    {
+      "id": "k02-metropolis-1",
+      "name": "세 곡창의 문",
+      "type": "metropolis",
+      "x": 575,
+      "y": 93,
+      "z": 695,
+      "kingdom": "K02",
+      "concept": "벨포르 동관. 세드릭 백작령 관문 대도시.",
+      "teleport": true
+    },
+    {
+      "id": "k02-city-1",
+      "name": "수레마루",
+      "type": "city",
+      "x": 520,
+      "y": 87,
+      "z": 565,
+      "kingdom": "K02",
+      "concept": "중앙 평원 북부 교역로 집산 도시.",
+      "teleport": true
+    },
+    {
+      "id": "test-hamlet",
+      "name": "솔샘뜰",
+      "type": "village",
+      "x": 625,
+      "y": 81,
+      "z": 628,
+      "kingdom": "K02",
+      "concept": "왕실 등록명 솔레이유 촌. 발렌티아 동부 곡창 계곡의 시작 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k02-village-1",
+      "name": "우물턱",
+      "type": "village",
+      "x": 552,
+      "y": 85,
+      "z": 668,
+      "kingdom": "K02",
+      "concept": "해곡성 남측 석조 우물 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k02-village-2",
+      "name": "남창골",
+      "type": "village",
+      "x": 618,
+      "y": 85,
+      "z": 725,
+      "kingdom": "K02",
+      "concept": "남부 곡창 지대와 바람누운 초원 경계 마을.",
+      "teleport": true
+    },
+    {
+      "id": "k03-capital-1",
+      "name": "서약의 계단",
+      "type": "capital",
+      "x": 445,
+      "y": 89,
+      "z": 785,
+      "kingdom": "K03",
+      "concept": "오르덴 신성교국 수도 루멘하임 성좌.",
+      "teleport": true
+    },
+    {
+      "id": "k03-metropolis-1",
+      "name": "백석회랑",
+      "type": "metropolis",
+      "x": 495,
+      "y": 98,
+      "z": 772,
+      "kingdom": "K03",
+      "concept": "백석 협곡 관문 남측의 대성당 회랑 도시.",
+      "teleport": true
+    },
+    {
+      "id": "k03-city-1",
+      "name": "촛농장터",
+      "type": "city",
+      "x": 471,
+      "y": 85,
+      "z": 829,
+      "kingdom": "K03",
+      "concept": "성수 순례강 연안 순례 물자 집산 도시.",
+      "teleport": true
+    },
+    {
+      "id": "k03-village-1",
+      "name": "종밭",
+      "type": "village",
+      "x": 412,
+      "y": 96,
+      "z": 775,
+      "kingdom": "K03",
+      "concept": "백색 서약 단애 아래 성종 주조 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k03-village-2",
+      "name": "밀랍골",
+      "type": "village",
+      "x": 525,
+      "y": 88,
+      "z": 795,
+      "kingdom": "K03",
+      "concept": "동쪽 순례길의 양봉·양초 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k03-village-3",
+      "name": "순례나루",
+      "type": "village",
+      "x": 422,
+      "y": 70,
+      "z": 850,
+      "kingdom": "K03",
+      "concept": "백석 만 해식 절벽 품의 순례 항구 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k04-capital-1",
+      "name": "쇠밧줄 성채",
+      "type": "capital",
+      "x": 365,
+      "y": 108,
+      "z": 570,
+      "kingdom": "K04",
+      "concept": "드라켄가드 산악령 수도. 동측 산록 단구의 모험가 요새.",
+      "teleport": true
+    },
+    {
+      "id": "k04-metropolis-1",
+      "name": "천둥고개",
+      "type": "metropolis",
+      "x": 315,
+      "y": 117,
+      "z": 605,
+      "kingdom": "K04",
+      "concept": "갈고리·천둥 산맥 유일의 대규모 마차 관문 대도시.",
+      "teleport": true
+    },
+    {
+      "id": "k04-city-1",
+      "name": "마지막 여관",
+      "type": "city",
+      "x": 425,
+      "y": 86,
+      "z": 558,
+      "kingdom": "K04",
+      "concept": "산맥 동편 대하 발원 계곡의 모험가 집결 도시.",
+      "teleport": true
+    },
+    {
+      "id": "k04-village-1",
+      "name": "갈퀴턱",
+      "type": "village",
+      "x": 368,
+      "y": 92,
+      "z": 520,
+      "kingdom": "K04",
+      "concept": "북부 광산 수로 초입의 산악 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k04-village-2",
+      "name": "바위샘",
+      "type": "village",
+      "x": 390,
+      "y": 87,
+      "z": 595,
+      "kingdom": "K04",
+      "concept": "고원 약수터 곁의 전초 마을.",
+      "teleport": true
+    },
+    {
+      "id": "k04-village-3",
+      "name": "고갯불",
+      "type": "village",
+      "x": 365,
+      "y": 87,
+      "z": 628,
+      "kingdom": "K04",
+      "concept": "천둥고개 동쪽 경사면의 봉화 마을.",
+      "teleport": true
+    },
+    {
+      "id": "k05-capital-1",
+      "name": "열두 저울",
+      "type": "capital",
+      "x": 1011,
+      "y": 79,
+      "z": 598,
+      "kingdom": "K05",
+      "concept": "바르카 상업연방 수도 자유항. 원양 항해 특허 본부.",
+      "teleport": true
+    },
+    {
+      "id": "k05-metropolis-1",
+      "name": "등잔가",
+      "type": "metropolis",
+      "x": 988,
+      "y": 69,
+      "z": 672,
+      "kingdom": "K05",
+      "concept": "합법 길드 허가 운하 유흥·정보상 지구.",
+      "teleport": true
+    },
+    {
+      "id": "k05-city-1",
+      "name": "동수문",
+      "type": "city",
+      "x": 1062,
+      "y": 74,
+      "z": 562,
+      "kingdom": "K05",
+      "concept": "솔라리스 동단 대삼각주 외항 수문 도시.",
+      "teleport": true
+    },
+    {
+      "id": "k05-village-1",
+      "name": "관세골",
+      "type": "village",
+      "x": 1055,
+      "y": 74,
+      "z": 725,
+      "kingdom": "K05",
+      "concept": "남부 삼각주 운하 검문 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k05-village-2",
+      "name": "비단나루",
+      "type": "village",
+      "x": 1012,
+      "y": 79,
+      "z": 522,
+      "kingdom": "K05",
+      "concept": "동북 해안 직물 하역 마을.",
+      "teleport": true
+    },
+    {
+      "id": "k05-village-3",
+      "name": "손바닥포",
+      "type": "village",
+      "x": 1058,
+      "y": 70,
+      "z": 635,
+      "kingdom": "K05",
+      "concept": "삼각주 하중도 어선 집결 포구.",
+      "teleport": true
+    },
+    {
+      "id": "k06-capital-1",
+      "name": "별추 원정",
+      "type": "capital",
+      "x": 845,
+      "y": 93,
+      "z": 470,
+      "kingdom": "K06",
+      "concept": "아스트라 왕립 마법원 수도. 별추 산맥 북부 고원 단구.",
+      "teleport": true
+    },
+    {
+      "id": "k06-metropolis-1",
+      "name": "고요한 렌즈",
+      "type": "metropolis",
+      "x": 908,
+      "y": 89,
+      "z": 495,
+      "kingdom": "K06",
+      "concept": "별추 분수령 북사면 마도 천문 관측 대도시.",
+      "teleport": true
+    },
+    {
+      "id": "k06-city-1",
+      "name": "반향석",
+      "type": "city",
+      "x": 955,
+      "y": 88,
+      "z": 455,
+      "kingdom": "K06",
+      "concept": "삼각주 북만과 접한 마법 공방 도시.",
+      "teleport": true
+    },
+    {
+      "id": "k06-village-1",
+      "name": "달장독골",
+      "type": "village",
+      "x": 859,
+      "y": 85,
+      "z": 420,
+      "kingdom": "K06",
+      "concept": "북해 절벽 인근 시약 숙성 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k06-village-2",
+      "name": "바람노루",
+      "type": "village",
+      "x": 795,
+      "y": 90,
+      "z": 455,
+      "kingdom": "K06",
+      "concept": "서부 고원 능선의 약초·관측 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k06-village-3",
+      "name": "등사인 마을",
+      "type": "village",
+      "x": 915,
+      "y": 86,
+      "z": 435,
+      "kingdom": "K06",
+      "concept": "동북 해안 등대 마법사 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k07-capital-1",
+      "name": "일곱 탁자",
+      "type": "capital",
+      "x": 815,
+      "y": 86,
+      "z": 810,
+      "kingdom": "K07",
+      "concept": "이종족 연합 수도. 스칼킨·정령·인간 사절 회의장.",
+      "teleport": true
+    },
+    {
+      "id": "k07-metropolis-1",
+      "name": "갈대합문",
+      "type": "metropolis",
+      "x": 872,
+      "y": 81,
+      "z": 838,
+      "kingdom": "K07",
+      "concept": "늪지 서쪽 수로와 맞닿은 리저드맨 교역 대도시.",
+      "teleport": true
+    },
+    {
+      "id": "k07-city-1",
+      "name": "잎쇠 장시",
+      "type": "city",
+      "x": 792,
+      "y": 81,
+      "z": 765,
+      "kingdom": "K07",
+      "concept": "태고 거목 심림 남단의 목공·약초 장시.",
+      "teleport": true
+    },
+    {
+      "id": "k07-village-1",
+      "name": "세 그루",
+      "type": "village",
+      "x": 855,
+      "y": 85,
+      "z": 770,
+      "kingdom": "K07",
+      "concept": "거목 뿌리 군락과 거대 늪지 경계 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k07-village-2",
+      "name": "짚돌밭",
+      "type": "village",
+      "x": 795,
+      "y": 85,
+      "z": 865,
+      "kingdom": "K07",
+      "concept": "남부 은빛 초원 경계의 석조 촌락.",
+      "teleport": true
+    },
+    {
+      "id": "k07-village-3",
+      "name": "버섯나루",
+      "type": "village",
+      "x": 855,
+      "y": 85,
+      "z": 895,
+      "kingdom": "K07",
+      "concept": "남해안 갯벌과 균사 숲의 포구 마을.",
+      "teleport": true
+    },
+    {
+      "id": "saltport-pier",
+      "name": "염등 외항",
+      "type": "port",
+      "x": 163,
+      "y": 64,
+      "z": 647,
+      "kingdom": "K01",
+      "concept": "탈라사 해안연맹 서해 외항 부두.",
+      "teleport": true
+    },
+    {
+      "id": "eastern-pier",
+      "name": "동수문 외항",
+      "type": "port",
+      "x": 1066,
+      "y": 74,
+      "z": 568,
+      "kingdom": "K05",
+      "concept": "바르카 상업연방 원양 항해선 출항 외항.",
+      "teleport": true
+    },
+    {
+      "id": "west-border-post",
+      "name": "해안·모험가 경계 초소",
+      "type": "border",
+      "x": 292,
+      "y": 121,
+      "z": 599,
+      "kingdom": "K04",
+      "concept": "천둥고개 서측 K01·K04 분수령 국경 초소.",
+      "teleport": true
+    },
+    {
+      "id": "south-border-post",
+      "name": "중앙·신성 경계 초소",
+      "type": "border",
+      "x": 495,
+      "y": 117,
+      "z": 734,
+      "kingdom": "K03",
+      "concept": "백석 협곡 관문의 중앙·신성 국경 초소.",
+      "teleport": true
+    },
+    {
+      "id": "east-border-post",
+      "name": "상인·연합 경계 초소",
+      "type": "border",
+      "x": 959,
+      "y": 119,
+      "z": 688,
+      "kingdom": "K07",
+      "concept": "거대 늪지 북측 제방의 상인·연합 국경 초소.",
+      "teleport": true
+    },
+    {
+      "id": "hamlet-center",
+      "name": "솔샘뜰 중심",
+      "type": "npc_hub",
+      "x": 630,
+      "y": 81,
+      "z": 628,
+      "kingdom": "K02",
+      "concept": "솔샘뜰 마을 광장.",
+      "teleport": true
+    },
+    {
+      "id": "hamlet-well",
+      "name": "솔샘뜰 우물",
+      "type": "npc_hub",
+      "x": 633,
+      "y": 81,
+      "z": 631,
+      "kingdom": "K02",
+      "concept": "마을 중앙 석조 우물.",
+      "teleport": false,
+      "display_only": true
+    },
+    {
+      "id": "hamlet-arena-entry",
+      "name": "철골렘 시험장 입구",
+      "type": "arena_entry",
+      "x": 656,
+      "y": 81,
+      "z": 631,
+      "kingdom": "K02",
+      "concept": "석벽 격리 철골렘 훈련장 진입점.",
+      "teleport": true
+    },
+    {
+      "id": "hamlet-golem-spawn",
+      "name": "철골렘 시험 스폰",
+      "type": "boss_spawn",
+      "x": 662,
+      "y": 81,
+      "z": 631,
+      "kingdom": "K02",
+      "concept": "HAMLET_IRON_GOLEM 중앙 소환 좌표.",
+      "teleport": true
+    },
+    {
+      "id": "caelum-landfall",
+      "name": "카엘룸 상륙",
+      "type": "continent",
+      "x": 1334,
+      "y": 89,
+      "z": 694,
+      "concept": "동쪽 대륙 카엘룸 서부 피오르 안전 상륙 고원.",
+      "teleport": true
+    },
+    {
+      "id": "caelum-anchor-ruin",
+      "name": "고대 차원 닻 유적",
+      "type": "landmark",
+      "continent": "caelum",
+      "x": 1476,
+      "y": 98,
+      "z": 711,
+      "concept": "카엘룸 W6 칼데라 중앙 암초 섬에 좌초한 고대 기계문명 차원 닻 지상 유적.",
+      "teleport": true
+    },
+    {
+      "id": "ashveil-plain",
+      "name": "애쉬벨 초록 벌판",
+      "type": "continent",
+      "x": 940,
+      "y": 97,
+      "z": 178,
+      "concept": "북쪽 멸망 대륙의 눈·얼음 없는 평화로운 에메랄드 초원.",
+      "teleport": true
+    },
+    {
+      "id": "ashveil-landing-west",
+      "name": "애쉬벨 남서 협곡 상륙로",
+      "type": "landing",
+      "x": 790,
+      "y": 92,
+      "z": 228,
+      "concept": "애쉬벨 해식 절벽을 통과하는 두 곳뿐인 협곡 진입로.",
+      "teleport": true
+    },
+    {
+      "id": "ashveil-landing-east",
+      "name": "애쉬벨 남동 협곡 상륙로",
+      "type": "landing",
+      "x": 1055,
+      "y": 94,
+      "z": 222,
+      "concept": "애쉬벨 해식 절벽을 통과하는 두 곳뿐인 협곡 진입로.",
+      "teleport": true
+    },
+    {
+      "id": "wild-great-marsh",
+      "name": "거대 늪지대",
+      "type": "hazard",
+      "x": 912,
+      "y": 66,
+      "z": 742,
+      "concept": "갈대 섬과 망상 수로, 물이 차면 잠기는 둑길.",
+      "teleport": true
+    },
+    {
+      "id": "wild-rot-marsh",
+      "name": "부패 늪지대",
+      "type": "hazard",
+      "x": 942,
+      "y": 71,
+      "z": 812,
+      "concept": "고대 냉각수 누출로 변이된 검은 이탄 늪지.",
+      "teleport": true
+    },
+    {
+      "id": "wild-thunder",
+      "name": "천둥의 산",
+      "type": "hazard",
+      "x": 295,
+      "y": 208,
+      "z": 517,
+      "concept": "상시 뇌운과 현무암·구리 피뢰 첨탑이 솟은 고산.",
+      "teleport": true
+    },
+    {
+      "id": "wild-undead",
+      "name": "언데드 평야",
+      "type": "hazard",
+      "x": 712,
+      "y": 77,
+      "z": 808,
+      "concept": "은빛 억새 초원과 건조 함몰 석회 분지가 펼쳐진 옛 전쟁터.",
+      "teleport": true
+    },
+    {
+      "id": "night-city",
+      "name": "등잔가 유흥 지구",
+      "type": "district",
+      "x": 992,
+      "y": 69,
+      "z": 680,
+      "concept": "운하와 선착장 사이 길드 허가 중세 유흥·정보 지구.",
+      "teleport": true
+    },
+    {
+      "id": "ridge-west",
+      "name": "갈고리·천둥 산맥",
+      "type": "ridge",
+      "x": 295,
+      "y": 188,
+      "z": 650,
+      "concept": "서부 해안과 내륙을 가르는 현무암 습곡 산맥.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "ridge-east",
+      "name": "별추 분수령",
+      "type": "ridge",
+      "x": 870,
+      "y": 189,
+      "z": 580,
+      "concept": "북동 마법사령과 중앙을 나누는 수정·석영 분수령.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "river-pass",
+      "name": "두가래 강 협곡",
+      "type": "river",
+      "x": 765,
+      "y": 68,
+      "z": 610,
+      "concept": "솔라리스 대하와 별거울 호수·수정 폭포가 합류하는 협곡.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "lacus-speculum",
+      "name": "별거울 호수",
+      "type": "inland_lake",
+      "x": 682,
+      "y": 63,
+      "z": 570,
+      "concept": "해발 Y=70의 단층 내륙 호수.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "ocean-maelstrom",
+      "name": "적도 폭풍대",
+      "type": "ocean_hazard",
+      "x": 1182,
+      "y": 69,
+      "z": 570,
+      "concept": "상시 뇌우와 심해 와류가 소용돌이치는 원양 장벽.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "ocean-razor-reef",
+      "name": "면도날 암초 열도",
+      "type": "ocean_hazard",
+      "x": 1182,
+      "y": 75,
+      "z": 820,
+      "concept": "warm_ocean 산호초와 수면 직하 톱니 암초 미궁.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "ocean-abyssal-trench",
+      "name": "북해 한류 해구",
+      "type": "ocean_hazard",
+      "x": 1115,
+      "y": 69,
+      "z": 315,
+      "concept": "애쉬벨과 남방 대륙 사이 순수 원양 한류 해구.",
+      "display_only": true,
+      "teleport": false
+    },
+    {
+      "id": "wonder-w1",
+      "name": "W1 유리화 대균열",
+      "type": "wonder",
+      "wonder": "W1",
+      "x": 720,
+      "y": 83,
+      "z": 514,
+      "concept": "세라 아크라이트의 열-마나 초기화 폭격 진원지. 50m 낙차 유리질 흑요석 단층 협곡.",
+      "teleport": true
+    },
+    {
+      "id": "wonder-w2",
+      "name": "W2 수정 폭포 분지",
+      "type": "wonder",
+      "wonder": "W2",
+      "x": 811,
+      "y": 204,
+      "z": 551,
+      "concept": "고지대 설수가 3단 방해석·자수정 정동 화단(water_y=132, 108, 86)을 넘쳐 대하에 합류하는 비경.",
+      "teleport": true
+    },
+    {
+      "id": "wonder-w3",
+      "name": "W3 태고 거목 심림",
+      "type": "wonder",
+      "wonder": "W3",
+      "x": 820,
+      "y": 80,
+      "z": 722,
+      "concept": "초기화 파동을 흡수하며 거대화한 세계수 뿌리 군락과 공중 뿌리 다리.",
+      "teleport": true
+    },
+    {
+      "id": "wonder-w4",
+      "name": "W4 백색 염호 · 침몰 유적",
+      "type": "wonder",
+      "wonder": "W4",
+      "x": 434,
+      "y": 71,
+      "z": 696,
+      "concept": "해발 Y=69 내륙 폐쇄 염호. 하얀 거울 수면 아래 옛 기계문명 수도교 아치가 잠겨 있다.",
+      "teleport": true
+    },
+    {
+      "id": "wonder-w5",
+      "name": "W5 공명 현무암 성가대",
+      "type": "wonder",
+      "wonder": "W5",
+      "x": 171,
+      "y": 87,
+      "z": 523,
+      "concept": "육각 현무암 주상절리 해식 아치가 조수에 맞춰 저음 화음을 울리는 북서 해안 절벽.",
+      "teleport": true
+    },
+    {
+      "id": "wonder-w6",
+      "name": "W6 천공 자철 아치 & 칼데라 천해",
+      "type": "wonder",
+      "wonder": "W6",
+      "x": 1480,
+      "y": 98,
+      "z": 715,
+      "concept": "수몰 화산 칼데라 내해(water_y=72)를 가로지르는 부유 자철-구리 아치와 중앙 암초 섬.",
+      "teleport": true
+    },
+    {
+      "id": "wonder-w7",
+      "name": "W7 침묵의 거울 호수군 & 동심 테라스",
+      "type": "wonder",
+      "wonder": "W7",
+      "x": 940,
+      "y": 99,
+      "z": 134,
+      "concept": "눈·얼음 0칸의 에메랄드 초원 위 고원 거울 호수(water_y=96, 102)와 95px 동심 테라스·40px 구거.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-death-counter",
+      "name": "지성체 사망 카운터 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-death-counter",
+      "x": 1515,
+      "y": 119,
+      "z": 865,
+      "concept": "카엘룸 대협곡 내부. 고대 비석 '◈ ⌬⍙⍜-Ⅶ [ 004,312 ] ⏣ ⎊⍧' 관측 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-central-altar",
+      "name": "중앙 최종 소환 제단",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-central-altar",
+      "x": 1495,
+      "y": 135,
+      "z": 825,
+      "concept": "카엘룸 중앙 메사 상단. 천사 유해 7개와 차원 닻 제어핵으로 제로스 발렌을 소환하는 제단.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-1",
+      "name": "멸망의 천사 1호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-1",
+      "x": 295,
+      "y": 196,
+      "z": 485,
+      "concept": "솔라리스 천둥의 산 주능선. 폭풍과 피뢰 첨탑의 첫 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-2",
+      "name": "멸망의 천사 2호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-2",
+      "x": 720,
+      "y": 83,
+      "z": 515,
+      "concept": "솔라리스 유리화 대균열. 열-마나 초기화 진원지의 두 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-3",
+      "name": "멸망의 천사 3호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-3",
+      "x": 965,
+      "y": 66,
+      "z": 815,
+      "concept": "솔라리스 부패 늪지대. 변이 포자 심층 둑길의 세 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-4",
+      "name": "멸망의 천사 4호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-4",
+      "x": 475,
+      "y": 87,
+      "z": 895,
+      "concept": "솔라리스 백석 만 해식 성주. 남서 해상 요새의 네 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-5",
+      "name": "멸망의 천사 5호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-5",
+      "x": 1510,
+      "y": 110,
+      "z": 445,
+      "concept": "카엘룸 북부 화산·열대 원시림. 다섯 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-6",
+      "name": "멸망의 천사 6호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-6",
+      "x": 1560,
+      "y": 147,
+      "z": 895,
+      "concept": "카엘룸 중남부 층상 고원. 여섯 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "sanctuary-angel-7",
+      "name": "멸망의 천사 7호 성소",
+      "type": "sanctuary",
+      "sanctuary": "sanctuary-angel-7",
+      "x": 1471,
+      "y": 172,
+      "z": 1115,
+      "concept": "카엘룸 남부 빙벽 군도. 일곱 번째 천사 강하 성소.",
+      "teleport": true
+    },
+    {
+      "id": "d-overrank-01",
+      "name": "수평선 밑 봉인",
+      "type": "dungeon",
+      "x": 981,
+      "y": 64,
+      "z": 821,
+      "rank": "OVERRANK",
+      "sector": "marsh_rot",
+      "access": "범람한 둑길과 갈대섬",
+      "concept": "가장 깊은 이탄층의 오래된 제방을 역으로 따라 들어간다.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 981,
+        "y": 64,
+        "z": 821
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-sss-01",
+      "name": "낙뢰에 깨진 광산탑",
+      "type": "dungeon",
+      "x": 285,
+      "y": 216,
+      "z": 497,
+      "rank": "SSS",
+      "sector": "thunder_peak",
+      "access": "노출된 바위 고개",
+      "concept": "탑의 부러진 피뢰침이 마지막 골짜기를 가리킨다.",
+      "entrance": "현무암과 피뢰침",
+      "safe_landing": {
+        "x": 285,
+        "y": 216,
+        "z": 497
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-sss-02",
+      "name": "돌아오지 않는 장례문",
+      "type": "dungeon",
+      "x": 707,
+      "y": 82,
+      "z": 868,
+      "rank": "SSS",
+      "sector": "undead_sunken",
+      "access": "불 꺼진 장례길",
+      "concept": "묘표 한 줄을 지나 길이 끝나는 능선에 문이 세워져 있다.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 707,
+        "y": 82,
+        "z": 868
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-ss-01",
+      "name": "조수 없는 수문",
+      "type": "dungeon",
+      "x": 174,
+      "y": 72,
+      "z": 499,
+      "rank": "SS",
+      "sector": "coast_cave",
+      "access": "간조에 드러나는 돌턱",
+      "concept": "해식 동굴의 조개선 위에 수문만 남았다.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 174,
+        "y": 72,
+        "z": 499
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-ss-02",
+      "name": "거꾸로 선 관측소",
+      "type": "dungeon",
+      "x": 834,
+      "y": 192,
+      "z": 549,
+      "rank": "SS",
+      "sector": "arcane_alpine",
+      "access": "닫힌 전망대의 외곽 회랑",
+      "concept": "무너진 별 관측기의 렌즈를 지나 지붕으로 들어간다.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 834,
+        "y": 192,
+        "z": 549
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-ss-03",
+      "name": "일곱 번째 묵언실",
+      "type": "dungeon",
+      "x": 353,
+      "y": 167,
+      "z": 744,
+      "rank": "SS",
+      "sector": "holy_cliff",
+      "access": "순례길 뒤의 폐쇄 계단",
+      "concept": "절벽 벽감에서 봉인 계단이 꺾인다.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 353,
+        "y": 167,
+        "z": 744
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-s-01",
+      "name": "범람한 수도원",
+      "type": "dungeon",
+      "x": 919,
+      "y": 66,
+      "z": 742,
+      "rank": "S",
+      "sector": "marsh_great",
+      "access": "범람한 둑길과 갈대섬",
+      "concept": "물 밖의 종루에서 반쯤 잠긴 중문으로 내려간다.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 919,
+        "y": 66,
+        "z": 742
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-s-02",
+      "name": "무게를 잃은 창고",
+      "type": "dungeon",
+      "x": 516,
+      "y": 137,
+      "z": 708,
+      "rank": "S",
+      "sector": "highland_pass",
+      "access": "급경사와 끊어진 짐길",
+      "concept": "짐길 단절부에서 공중에 기운 들보를 발견한다.",
+      "entrance": "깎은 석재와 버팀벽",
+      "safe_landing": {
+        "x": 516,
+        "y": 137,
+        "z": 708
+      },
+      "teleport": true,
+      "kingdom": "K02"
+    },
+    {
+      "id": "d-s-03",
+      "name": "재와 번개의 도가니",
+      "type": "dungeon",
+      "x": 319,
+      "y": 148,
+      "z": 655,
+      "rank": "S",
+      "sector": "thunder_quarry",
+      "access": "노출된 바위 고개",
+      "concept": "빛 번짐이 드러내는 노천 채석터의 옆 입구.",
+      "entrance": "현무암과 피뢰침",
+      "safe_landing": {
+        "x": 319,
+        "y": 148,
+        "z": 655
+      },
+      "teleport": true,
+      "kingdom": "K04"
+    },
+    {
+      "id": "d-s-04",
+      "name": "빈 군막",
+      "type": "dungeon",
+      "x": 711,
+      "y": 78,
+      "z": 828,
+      "rank": "S",
+      "sector": "undead_steppe",
+      "access": "불 꺼진 장례길",
+      "concept": "풀밭에 줄 맞춰 남은 말뚝의 끝이 입구다.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 711,
+        "y": 78,
+        "z": 828
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-a-01",
+      "name": "조가비 방파제",
+      "type": "dungeon",
+      "x": 190,
+      "y": 80,
+      "z": 604,
+      "rank": "A",
+      "sector": "coast",
+      "access": "간조에 드러나는 돌턱",
+      "concept": "부서진 사석 더미 아래 바닷물 통로.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 190,
+        "y": 80,
+        "z": 604
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-a-02",
+      "name": "반향의 수직서고",
+      "type": "dungeon",
+      "x": 858,
+      "y": 104,
+      "z": 513,
+      "rank": "A",
+      "sector": "arcane",
+      "access": "닫힌 전망대의 외곽 회랑",
+      "concept": "단층을 따라 놓인 돌서랍과 비틀린 계단.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 858,
+        "y": 104,
+        "z": 513
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-a-03",
+      "name": "저울추 저장고",
+      "type": "dungeon",
+      "x": 998,
+      "y": 70,
+      "z": 685,
+      "rank": "A",
+      "sector": "night_city",
+      "access": "여관 뒤 골목과 측문",
+      "concept": "버려진 검인 추를 쌓아 봉쇄한 문.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 998,
+        "y": 70,
+        "z": 685
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-a-04",
+      "name": "검은 갈대의 은신처",
+      "type": "dungeon",
+      "x": 889,
+      "y": 69,
+      "z": 734,
+      "rank": "A",
+      "sector": "marsh_great",
+      "access": "범람한 둑길과 갈대섬",
+      "concept": "갈대 운반 뗏목이 빠진 축대.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 889,
+        "y": 69,
+        "z": 734
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-a-05",
+      "name": "빛 받는 석실",
+      "type": "dungeon",
+      "x": 422,
+      "y": 84,
+      "z": 813,
+      "rank": "A",
+      "sector": "holy",
+      "access": "순례길 뒤의 폐쇄 계단",
+      "concept": "정오의 빛이 벽에 투영되는 단 하나의 문.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 422,
+        "y": 84,
+        "z": 813
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-b-01",
+      "name": "빈 마구간 성채",
+      "type": "dungeon",
+      "x": 568,
+      "y": 88,
+      "z": 630,
+      "rank": "B",
+      "sector": "highland",
+      "access": "급경사와 끊어진 짐길",
+      "concept": "철편이 걸린 옛 마구간 현관.",
+      "entrance": "깎은 석재와 버팀벽",
+      "safe_landing": {
+        "x": 568,
+        "y": 88,
+        "z": 630
+      },
+      "teleport": true,
+      "kingdom": "K02"
+    },
+    {
+      "id": "d-b-02",
+      "name": "은진자 실험실",
+      "type": "dungeon",
+      "x": 824,
+      "y": 100,
+      "z": 493,
+      "rank": "B",
+      "sector": "arcane",
+      "access": "닫힌 전망대의 외곽 회랑",
+      "concept": "녹이 슨 추가 문을 세 번 스친다.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 824,
+        "y": 100,
+        "z": 493
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-b-03",
+      "name": "열린 능묘",
+      "type": "dungeon",
+      "x": 780,
+      "y": 86,
+      "z": 841,
+      "rank": "B",
+      "sector": "south",
+      "access": "불 꺼진 장례길",
+      "concept": "수레바퀴 너비만 한 묘지 옆 틈.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 780,
+        "y": 86,
+        "z": 841
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-b-04",
+      "name": "밀수품 배수구",
+      "type": "dungeon",
+      "x": 966,
+      "y": 70,
+      "z": 661,
+      "rank": "B",
+      "sector": "night_city",
+      "access": "여관 뒤 골목과 측문",
+      "concept": "직조소 아래 방수문 하나가 열려 있다.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 966,
+        "y": 70,
+        "z": 661
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-b-05",
+      "name": "초승 모래굴",
+      "type": "dungeon",
+      "x": 226,
+      "y": 87,
+      "z": 622,
+      "rank": "B",
+      "sector": "coast",
+      "access": "간조에 드러나는 돌턱",
+      "concept": "모래턱과 바위 사이 초승달 모양의 입구.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 226,
+        "y": 87,
+        "z": 622
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-b-06",
+      "name": "다리 없는 나루",
+      "type": "dungeon",
+      "x": 947,
+      "y": 69,
+      "z": 746,
+      "rank": "B",
+      "sector": "marsh_great",
+      "access": "범람한 둑길과 갈대섬",
+      "concept": "끊어진 나무교 아래 석교의 하부.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 947,
+        "y": 69,
+        "z": 746
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-c-01",
+      "name": "석탄 종소리굴",
+      "type": "dungeon",
+      "x": 368,
+      "y": 107,
+      "z": 547,
+      "rank": "C",
+      "sector": "thunder",
+      "access": "노출된 바위 고개",
+      "concept": "광부가 신호를 남긴 매달린 종.",
+      "entrance": "현무암과 피뢰침",
+      "safe_landing": {
+        "x": 368,
+        "y": 107,
+        "z": 547
+      },
+      "teleport": true,
+      "kingdom": "K04"
+    },
+    {
+      "id": "d-c-02",
+      "name": "멈춘 시계방",
+      "type": "dungeon",
+      "x": 870,
+      "y": 91,
+      "z": 475,
+      "rank": "C",
+      "sector": "arcane",
+      "access": "닫힌 전망대의 외곽 회랑",
+      "concept": "회랑 끝의 물시계 저수조.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 870,
+        "y": 91,
+        "z": 475
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-c-03",
+      "name": "곡물 환기통",
+      "type": "dungeon",
+      "x": 964,
+      "y": 69,
+      "z": 706,
+      "rank": "C",
+      "sector": "night_city",
+      "access": "여관 뒤 골목과 측문",
+      "concept": "식량창고 뒤 점검구.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 964,
+        "y": 69,
+        "z": 706
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-c-04",
+      "name": "흰뿌리 양어장",
+      "type": "dungeon",
+      "x": 907,
+      "y": 69,
+      "z": 764,
+      "rank": "C",
+      "sector": "marsh_great",
+      "access": "범람한 둑길과 갈대섬",
+      "concept": "그물 건조대 너머의 수차 밑.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 907,
+        "y": 69,
+        "z": 764
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-c-05",
+      "name": "안개 방앗간",
+      "type": "dungeon",
+      "x": 778,
+      "y": 86,
+      "z": 881,
+      "rank": "C",
+      "sector": "south",
+      "access": "불 꺼진 장례길",
+      "concept": "이끼 낀 맷돌 뒤 낮은 문.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 778,
+        "y": 86,
+        "z": 881
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-c-06",
+      "name": "노란 밀랍고",
+      "type": "dungeon",
+      "x": 462,
+      "y": 85,
+      "z": 807,
+      "rank": "C",
+      "sector": "holy",
+      "access": "순례길 뒤의 폐쇄 계단",
+      "concept": "발자국이 끊기는 양초 저장대.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 462,
+        "y": 85,
+        "z": 807
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-c-07",
+      "name": "목재 계류굴",
+      "type": "dungeon",
+      "x": 202,
+      "y": 86,
+      "z": 566,
+      "rank": "C",
+      "sector": "coast",
+      "access": "간조에 드러나는 돌턱",
+      "concept": "고정 밧줄이 수면 가까이 놓인 움푹한 곳.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 202,
+        "y": 86,
+        "z": 566
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-d-01",
+      "name": "폐쇄된 소금창",
+      "type": "dungeon",
+      "x": 220,
+      "y": 86,
+      "z": 566,
+      "rank": "D",
+      "sector": "coast",
+      "access": "정착지 연결로 주변",
+      "concept": "소금 건조장 반대편의 하역문.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 220,
+        "y": 86,
+        "z": 566
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-d-02",
+      "name": "곡괭이 휴게소",
+      "type": "dungeon",
+      "x": 410,
+      "y": 86,
+      "z": 539,
+      "rank": "D",
+      "sector": "thunder",
+      "access": "정착지 연결로 주변",
+      "concept": "작업장 담벼락 옆 낮은 갱도.",
+      "entrance": "현무암과 피뢰침",
+      "safe_landing": {
+        "x": 410,
+        "y": 86,
+        "z": 539
+      },
+      "teleport": true,
+      "kingdom": "K04"
+    },
+    {
+      "id": "d-d-03",
+      "name": "삼나무 검사소",
+      "type": "dungeon",
+      "x": 590,
+      "y": 85,
+      "z": 676,
+      "rank": "D",
+      "sector": "highland",
+      "access": "정착지 연결로 주변",
+      "concept": "오래된 수레 검문소의 후문.",
+      "entrance": "깎은 석재와 버팀벽",
+      "safe_landing": {
+        "x": 590,
+        "y": 85,
+        "z": 676
+      },
+      "teleport": true,
+      "kingdom": "K02"
+    },
+    {
+      "id": "d-d-04",
+      "name": "분필 동굴",
+      "type": "dungeon",
+      "x": 878,
+      "y": 85,
+      "z": 405,
+      "rank": "D",
+      "sector": "arcane",
+      "access": "정착지 연결로 주변",
+      "concept": "흰 가루가 묻은 바위 굴뚝.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 878,
+        "y": 85,
+        "z": 405
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-d-05",
+      "name": "팻말 없는 지하실",
+      "type": "dungeon",
+      "x": 1020,
+      "y": 70,
+      "z": 652,
+      "rank": "D",
+      "sector": "night_city",
+      "access": "운하 생활권 샛길",
+      "concept": "빈 상가 앞 물동이 밑.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 1020,
+        "y": 70,
+        "z": 652
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-d-06",
+      "name": "갈대편지 구덩이",
+      "type": "dungeon",
+      "x": 869,
+      "y": 85,
+      "z": 814,
+      "rank": "D",
+      "sector": "marsh_south",
+      "access": "정착지 연결로 주변",
+      "concept": "말린 갈대 편지가 걸린 수문.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 869,
+        "y": 85,
+        "z": 814
+      },
+      "teleport": true,
+      "kingdom": "K07"
+    },
+    {
+      "id": "d-d-07",
+      "name": "기운 울타리 터",
+      "type": "dungeon",
+      "x": 836,
+      "y": 86,
+      "z": 785,
+      "rank": "D",
+      "sector": "south",
+      "access": "정착지 연결로 주변",
+      "concept": "경계 말뚝 끝에 있는 작은 조피.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 836,
+        "y": 86,
+        "z": 785
+      },
+      "teleport": true,
+      "kingdom": "K07"
+    },
+    {
+      "id": "d-d-08",
+      "name": "돌절구 쉼터",
+      "type": "dungeon",
+      "x": 424,
+      "y": 86,
+      "z": 797,
+      "rank": "D",
+      "sector": "holy",
+      "access": "정착지 연결로 주변",
+      "concept": "순례 참가자들이 남긴 낡은 절구 안편.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 424,
+        "y": 86,
+        "z": 797
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-e-01",
+      "name": "마른 어구간",
+      "type": "dungeon",
+      "x": 194,
+      "y": 81,
+      "z": 630,
+      "rank": "E",
+      "sector": "coast",
+      "access": "정착지 연결로 주변",
+      "concept": "등대길 어구를 말리던 아치.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 194,
+        "y": 81,
+        "z": 630
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-e-02",
+      "name": "깨진 삽 창고",
+      "type": "dungeon",
+      "x": 392,
+      "y": 80,
+      "z": 517,
+      "rank": "E",
+      "sector": "thunder",
+      "access": "정착지 연결로 주변",
+      "concept": "마른 골짜기에 묻힌 포대창.",
+      "entrance": "현무암과 피뢰침",
+      "safe_landing": {
+        "x": 392,
+        "y": 80,
+        "z": 517
+      },
+      "teleport": true,
+      "kingdom": "K04"
+    },
+    {
+      "id": "d-e-03",
+      "name": "찢어진 지도막",
+      "type": "dungeon",
+      "x": 446,
+      "y": 84,
+      "z": 570,
+      "rank": "E",
+      "sector": "highland",
+      "access": "정착지 연결로 주변",
+      "concept": "오래된 개척 도로 야영막.",
+      "entrance": "깎은 석재와 버팀벽",
+      "safe_landing": {
+        "x": 446,
+        "y": 84,
+        "z": 570
+      },
+      "teleport": true,
+      "kingdom": "K02"
+    },
+    {
+      "id": "d-e-04",
+      "name": "잉크 항아리방",
+      "type": "dungeon",
+      "x": 774,
+      "y": 82,
+      "z": 443,
+      "rank": "E",
+      "sector": "arcane",
+      "access": "정착지 연결로 주변",
+      "concept": "종이 작업장이 비운 옆문.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 774,
+        "y": 82,
+        "z": 443
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-e-05",
+      "name": "빈 서랍 회관",
+      "type": "dungeon",
+      "x": 993,
+      "y": 71,
+      "z": 656,
+      "rank": "E",
+      "sector": "night_city",
+      "access": "운하 생활권 샛길",
+      "concept": "거래 내역함 뒤 짧은 계단.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 993,
+        "y": 71,
+        "z": 656
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-e-06",
+      "name": "개구리 못 차고",
+      "type": "dungeon",
+      "x": 996,
+      "y": 81,
+      "z": 504,
+      "rank": "E",
+      "sector": "merchant_east",
+      "access": "정착지 연결로 주변",
+      "concept": "얕은 웅덩이에 걸친 썩은 보.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 996,
+        "y": 81,
+        "z": 504
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-e-07",
+      "name": "볏단 초소",
+      "type": "dungeon",
+      "x": 836,
+      "y": 82,
+      "z": 755,
+      "rank": "E",
+      "sector": "south",
+      "access": "정착지 연결로 주변",
+      "concept": "풀 위의 오래된 경계 초소.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 836,
+        "y": 82,
+        "z": 755
+      },
+      "teleport": true,
+      "kingdom": "K07"
+    },
+    {
+      "id": "d-e-08",
+      "name": "낮은 촛불 옆문",
+      "type": "dungeon",
+      "x": 434,
+      "y": 82,
+      "z": 829,
+      "rank": "E",
+      "sector": "holy",
+      "access": "정착지 연결로 주변",
+      "concept": "정비 인부가 드나들던 옆쪽 입구.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 434,
+        "y": 82,
+        "z": 829
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-e-09",
+      "name": "게딱지 틈",
+      "type": "dungeon",
+      "x": 166,
+      "y": 81,
+      "z": 744,
+      "rank": "E",
+      "sector": "coast",
+      "access": "정착지 연결로 주변",
+      "concept": "갯바위에 덧댄 부서진 돌문.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 166,
+        "y": 81,
+        "z": 744
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-f-01",
+      "name": "배통 작업대",
+      "type": "dungeon",
+      "x": 204,
+      "y": 79,
+      "z": 700,
+      "rank": "F",
+      "sector": "coast",
+      "access": "정착지 연결로 주변",
+      "concept": "마을 길과 가까운 비어 있는 수리소.",
+      "entrance": "젖은 돌과 밧줄 고리",
+      "safe_landing": {
+        "x": 204,
+        "y": 79,
+        "z": 700
+      },
+      "teleport": true,
+      "kingdom": "K01"
+    },
+    {
+      "id": "d-f-02",
+      "name": "첫 곡괭이굴",
+      "type": "dungeon",
+      "x": 380,
+      "y": 83,
+      "z": 499,
+      "rank": "F",
+      "sector": "thunder",
+      "access": "정착지 연결로 주변",
+      "concept": "버려진 광장비 선반의 끝.",
+      "entrance": "현무암과 피뢰침",
+      "safe_landing": {
+        "x": 380,
+        "y": 83,
+        "z": 499
+      },
+      "teleport": true,
+      "kingdom": "K04"
+    },
+    {
+      "id": "d-f-03",
+      "name": "수레바퀴 창고",
+      "type": "dungeon",
+      "x": 422,
+      "y": 84,
+      "z": 582,
+      "rank": "F",
+      "sector": "highland",
+      "access": "정착지 연결로 주변",
+      "concept": "밭 가장자리의 버려진 턱.",
+      "entrance": "깎은 석재와 버팀벽",
+      "safe_landing": {
+        "x": 422,
+        "y": 84,
+        "z": 582
+      },
+      "teleport": true,
+      "kingdom": "K04"
+    },
+    {
+      "id": "d-f-04",
+      "name": "모래시계 보관칸",
+      "type": "dungeon",
+      "x": 936,
+      "y": 79,
+      "z": 423,
+      "rank": "F",
+      "sector": "arcane",
+      "access": "정착지 연결로 주변",
+      "concept": "길 옆 비어 있는 외부 창고.",
+      "entrance": "유리와 자수정 주춧돌",
+      "safe_landing": {
+        "x": 936,
+        "y": 79,
+        "z": 423
+      },
+      "teleport": true,
+      "kingdom": "K06"
+    },
+    {
+      "id": "d-f-05",
+      "name": "홍차 저장고",
+      "type": "dungeon",
+      "x": 974,
+      "y": 70,
+      "z": 684,
+      "rank": "F",
+      "sector": "night_city",
+      "access": "운하 생활권 샛길",
+      "concept": "상점 거리 툇마루 뒤의 창고문.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 974,
+        "y": 70,
+        "z": 684
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-f-06",
+      "name": "둑길 치마굴",
+      "type": "dungeon",
+      "x": 865,
+      "y": 79,
+      "z": 748,
+      "rank": "F",
+      "sector": "marsh_south",
+      "access": "정착지 연결로 주변",
+      "concept": "나무판이 걸쳐진 얕은 둑.",
+      "entrance": "이끼 묻은 수문과 진흙",
+      "safe_landing": {
+        "x": 865,
+        "y": 79,
+        "z": 748
+      },
+      "teleport": true,
+      "kingdom": "K07"
+    },
+    {
+      "id": "d-f-07",
+      "name": "풀밭 맹꽁이굴",
+      "type": "dungeon",
+      "x": 770,
+      "y": 79,
+      "z": 755,
+      "rank": "F",
+      "sector": "south",
+      "access": "정착지 연결로 주변",
+      "concept": "길에서 보이는 작은 석재 구멍.",
+      "entrance": "잔디 얹은 석실과 참나무",
+      "safe_landing": {
+        "x": 770,
+        "y": 79,
+        "z": 755
+      },
+      "teleport": true,
+      "kingdom": "K07"
+    },
+    {
+      "id": "d-f-08",
+      "name": "고해실 밑바닥",
+      "type": "dungeon",
+      "x": 442,
+      "y": 84,
+      "z": 809,
+      "rank": "F",
+      "sector": "holy",
+      "access": "정착지 연결로 주변",
+      "concept": "마른 수로가 시작하는 돌발판.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 442,
+        "y": 84,
+        "z": 809
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-f-09",
+      "name": "마차 차양",
+      "type": "dungeon",
+      "x": 1020,
+      "y": 69,
+      "z": 708,
+      "rank": "F",
+      "sector": "night_city",
+      "access": "운하 생활권 샛길",
+      "concept": "비에 젖은 정비칸 뒤 회랑.",
+      "entrance": "벽돌과 검은 떡갈나무",
+      "safe_landing": {
+        "x": 1020,
+        "y": 69,
+        "z": 708
+      },
+      "teleport": true,
+      "kingdom": "K05"
+    },
+    {
+      "id": "d-f-10",
+      "name": "돌순례자의 벽감",
+      "type": "dungeon",
+      "x": 474,
+      "y": 84,
+      "z": 853,
+      "rank": "F",
+      "sector": "holy",
+      "access": "정착지 연결로 주변",
+      "concept": "주 도로와 연결된 작은 벽감.",
+      "entrance": "백색 돌의 부서진 아치",
+      "safe_landing": {
+        "x": 474,
+        "y": 84,
+        "z": 853
+      },
+      "teleport": true,
+      "kingdom": "K03"
+    },
+    {
+      "id": "d-cae-overrank-01",
+      "name": "차원 닻 제어핵 폐허",
+      "type": "dungeon",
+      "x": 1480,
+      "y": 98,
+      "z": 715,
+      "rank": "OVERRANK",
+      "sector": "caelum_anchor",
+      "access": "칼데라 내해 자철 아치",
+      "concept": "천공 자철 아치 아래 잠긴 고대 행성 안정화 제어실(dimensional_anchor_core).",
+      "entrance": "자철석과 구리 제어핵",
+      "safe_landing": {
+        "x": 1480,
+        "y": 98,
+        "z": 715
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-cae-sss-01",
+      "name": "열기둥 용광로",
+      "type": "dungeon",
+      "x": 1498,
+      "y": 154,
+      "z": 464,
+      "rank": "SSS",
+      "sector": "caelum_volcano",
+      "access": "북부 화산 원시림 능선",
+      "concept": "활화산 분기공과 거목 뿌리가 얽힌 고대 합금 제련소.",
+      "entrance": "현무암 분기공과 합금 문",
+      "safe_landing": {
+        "x": 1498,
+        "y": 154,
+        "z": 464
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-cae-sss-02",
+      "name": "얼음벽 심해 갑문",
+      "type": "dungeon",
+      "x": 1482,
+      "y": 138,
+      "z": 1097,
+      "rank": "SSS",
+      "sector": "caelum_ice",
+      "access": "남부 빙벽 군도 해협",
+      "concept": "빙하 해식 절벽 사이 얼어붙은 수직 수문탑.",
+      "entrance": "얼음 기둥과 철제 갑문",
+      "safe_landing": {
+        "x": 1482,
+        "y": 138,
+        "z": 1097
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-cae-ss-01",
+      "name": "붉은 절벽 공명실",
+      "type": "dungeon",
+      "x": 1510,
+      "y": 137,
+      "z": 871,
+      "rank": "SS",
+      "sector": "caelum_canyon",
+      "access": "카엘룸 대협곡 암벽",
+      "concept": "협곡 중턱 암벽에 파인 고대 관측 회랑.",
+      "entrance": "붉은 사암 암벽 회랑",
+      "safe_landing": {
+        "x": 1510,
+        "y": 137,
+        "z": 871
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-cae-s-01",
+      "name": "선착장 바깥 좌초선",
+      "type": "dungeon",
+      "x": 1355,
+      "y": 92,
+      "z": 658,
+      "rank": "S",
+      "sector": "caelum_fjord",
+      "access": "카엘룸 서부 피오르",
+      "concept": "자력 이상으로 절벽에 박힌 고대 강철선 잔해.",
+      "entrance": "좌초된 고대 강철 선체",
+      "safe_landing": {
+        "x": 1355,
+        "y": 92,
+        "z": 658
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-cae-s-02",
+      "name": "붉은 메사의 계단정",
+      "type": "dungeon",
+      "x": 1484,
+      "y": 137,
+      "z": 843,
+      "rank": "S",
+      "sector": "caelum_plateau",
+      "access": "중남부 층상 고원",
+      "concept": "붉은 사암 3단 고원 위의 천문 측정 우물.",
+      "entrance": "사암 계단과 관측 우물",
+      "safe_landing": {
+        "x": 1484,
+        "y": 137,
+        "z": 843
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-sea-ss-01",
+      "name": "산호 소용돌이 등대",
+      "type": "dungeon",
+      "x": 1182,
+      "y": 75,
+      "z": 820,
+      "rank": "SS",
+      "sector": "ocean_razor_reef",
+      "access": "면도날 암초 열도",
+      "concept": "암초 군도 한가운데 반쯤 무너진 고대 항로 표지탑.",
+      "entrance": "산호 석회암 등대 잔해",
+      "safe_landing": {
+        "x": 1182,
+        "y": 75,
+        "z": 820
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-sea-s-01",
+      "name": "난파선 무덤 조타실",
+      "type": "dungeon",
+      "x": 1182,
+      "y": 69,
+      "z": 570,
+      "rank": "S",
+      "sector": "ocean_maelstrom",
+      "access": "적도 폭풍대 와류",
+      "concept": "폭풍 와류 해역의 암초에 걸린 거대 원양선 선체.",
+      "entrance": "침몰 원양선 갑판",
+      "safe_landing": {
+        "x": 1182,
+        "y": 69,
+        "z": 570
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-sea-a-01",
+      "name": "유빙 경계 부표탑",
+      "type": "dungeon",
+      "x": 1115,
+      "y": 69,
+      "z": 315,
+      "rank": "A",
+      "sector": "ocean_trench",
+      "access": "북해 한류 해구 경계",
+      "concept": "북해 해류 경계에 떠 있는 철제 관측 부표 기둥.",
+      "entrance": "부식된 철제 관측 부표",
+      "safe_landing": {
+        "x": 1115,
+        "y": 69,
+        "z": 315
+      },
+      "teleport": true
+    },
+    {
+      "id": "d-ash-a-01",
+      "name": "침묵의 관측 지하실",
+      "type": "dungeon",
+      "x": 899,
+      "y": 105,
+      "z": 114,
+      "rank": "A",
+      "sector": "ashveil_w7",
+      "access": "동심 테라스 직교 구거",
+      "concept": "거울 호수 가장자리 직교 구거 교차점 아래 봉인된 첫 시험장 계측실.",
+      "entrance": "이끼 낀 기하학 석실 입구",
+      "safe_landing": {
+        "x": 899,
+        "y": 105,
+        "z": 114
+      },
+      "teleport": true
+    }
+  ]
+}

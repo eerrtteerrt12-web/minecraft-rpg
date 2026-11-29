@@ -1,0 +1,13 @@
+name: IsekaiCombatPhase1
+version: 0.2.0
+main: com.isekai.combat.plugin.IsekaiCombatPhase1Plugin
+api-version: '1.21'
+description: 이세계 근접전투 1차 목표 (견습검사 근접전투 + 철골렘 보스전)
+commands:
+  train:
+    description: 훈련장 명령 (허수아비, 스탯, 레벨, 직업, 보스, 표시, 기록)
+    usage: "/train <dummy|clear|kit|debug|level|class|stat|boss|arena|log> ..."
+permissions:
+  isekaicombat.train:
+    description: 훈련장 명령과 J 메뉴
+    default: op

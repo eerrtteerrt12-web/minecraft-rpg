@@ -1,0 +1,206 @@
+{
+  "0": {
+    "code": "ocean",
+    "name": "원양 바다",
+    "category": "ocean",
+    "continent": "ocean"
+  },
+  "1": {
+    "code": "K01",
+    "name": "탈라사 해안연맹",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "2": {
+    "code": "K02",
+    "name": "발렌티아 왕국",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "3": {
+    "code": "K03",
+    "name": "오르덴 신성교국",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "4": {
+    "code": "K04",
+    "name": "드라켄가드 산악령",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "5": {
+    "code": "K05",
+    "name": "바르카 상업연방",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "6": {
+    "code": "K06",
+    "name": "아스트라 왕립 마법원",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "7": {
+    "code": "K07",
+    "name": "일곱 탁자 연합",
+    "category": "kingdom",
+    "continent": "solaris"
+  },
+  "10": {
+    "code": "wild-great-marsh",
+    "name": "거대 늪지대",
+    "category": "wild",
+    "continent": "solaris"
+  },
+  "11": {
+    "code": "wild-rot-marsh",
+    "name": "부패 늪지대",
+    "category": "wild",
+    "continent": "solaris"
+  },
+  "12": {
+    "code": "wild-thunder",
+    "name": "천둥의 산",
+    "category": "wild",
+    "continent": "solaris"
+  },
+  "13": {
+    "code": "wild-undead",
+    "name": "언데드 평야",
+    "category": "wild",
+    "continent": "solaris"
+  },
+  "14": {
+    "code": "night-city",
+    "name": "등잔가 유흥 지구",
+    "category": "district",
+    "continent": "solaris"
+  },
+  "21": {
+    "code": "W1",
+    "name": "유리화 대균열",
+    "category": "wonder",
+    "continent": "solaris"
+  },
+  "22": {
+    "code": "W2",
+    "name": "수정 폭포 분지",
+    "category": "wonder",
+    "continent": "solaris"
+  },
+  "23": {
+    "code": "W3",
+    "name": "태고 거목 심림",
+    "category": "wonder",
+    "continent": "solaris"
+  },
+  "24": {
+    "code": "W4",
+    "name": "백색 염호 · 침몰 유적",
+    "category": "wonder",
+    "continent": "solaris"
+  },
+  "25": {
+    "code": "W5",
+    "name": "공명 현무암 성가대",
+    "category": "wonder",
+    "continent": "solaris"
+  },
+  "26": {
+    "code": "W6",
+    "name": "천공 자철 아치 & 칼데라 천해",
+    "category": "wonder",
+    "continent": "caelum"
+  },
+  "27": {
+    "code": "W7",
+    "name": "침묵의 거울 호수군 & 동심 테라스",
+    "category": "wonder",
+    "continent": "ashveil"
+  },
+  "31": {
+    "code": "sea-frostwind-fjord",
+    "name": "칼바람 피오르",
+    "category": "inland_sea",
+    "continent": "solaris"
+  },
+  "32": {
+    "code": "sea-crescent-bay",
+    "name": "초승달 내만 & 염등 석호",
+    "category": "inland_sea",
+    "continent": "solaris"
+  },
+  "33": {
+    "code": "sea-white-oath-gulf",
+    "name": "백석 만",
+    "category": "inland_sea",
+    "continent": "solaris"
+  },
+  "34": {
+    "code": "lake-lacus-speculum",
+    "name": "별거울 호수",
+    "category": "inland_lake",
+    "continent": "solaris"
+  },
+  "35": {
+    "code": "sea-twin-delta",
+    "name": "동남 삼각주 내만",
+    "category": "inland_sea",
+    "continent": "solaris"
+  },
+  "41": {
+    "code": "caelum-volcanic-jungle",
+    "name": "카엘룸 북부 화산·열대 원시림",
+    "category": "continent_zone",
+    "continent": "caelum"
+  },
+  "42": {
+    "code": "caelum-caldera-sea",
+    "name": "카엘룸 중북부 칼데라 내해",
+    "category": "continent_zone",
+    "continent": "caelum"
+  },
+  "43": {
+    "code": "caelum-canyon-plateau",
+    "name": "카엘룸 중남부 층상 고원 & 대협곡",
+    "category": "continent_zone",
+    "continent": "caelum"
+  },
+  "44": {
+    "code": "caelum-ice-archipelago",
+    "name": "카엘룸 남부 빙벽 군도",
+    "category": "continent_zone",
+    "continent": "caelum"
+  },
+  "50": {
+    "code": "ashveil-plains",
+    "name": "애쉬벨 절벽 고립 녹지",
+    "category": "continent_zone",
+    "continent": "ashveil"
+  },
+  "61": {
+    "code": "ocean-maelstrom",
+    "name": "적도 폭풍대",
+    "category": "ocean_hazard",
+    "continent": "ocean"
+  },
+  "62": {
+    "code": "ocean-razor-reef",
+    "name": "면도날 암초 열도",
+    "category": "ocean_hazard",
+    "continent": "ocean"
+  },
+  "63": {
+    "code": "ocean-abyssal-trench",
+    "name": "북해 한류 해구 & 와류 해협",
+    "category": "ocean_hazard",
+    "continent": "ocean"
+  },
+  "70": {
+    "code": "hamlet-box",
+    "name": "솔샘뜰 안전 생활권",
+    "category": "hamlet",
+    "continent": "solaris"
+  }
+}

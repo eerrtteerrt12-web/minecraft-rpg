@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세 대륙 검증 지도</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121d22;color:#eee8d7;font:15px/1.5 system-ui,sans-serif}
+header{padding:18px 24px;background:#19282c;border-bottom:1px solid #44585b}
+h1,h2,p{margin:0}h1{font-size:25px}h2{font-size:18px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 290px;min-height:80vh}
+section{overflow:auto;background:#183647}aside{padding:18px;border-left:1px solid #44585b}
+svg{display:block;width:100%;min-width:850px;background:#183647}
+select,button{width:100%;background:#26383d;color:inherit;border:1px solid #5e7777;border-radius:5px;padding:8px;font:inherit}
+button{cursor:pointer;margin-top:12px}button:disabled{opacity:.5;cursor:default}
+.choices{display:flex;gap:12px;flex-wrap:wrap;margin-top:9px}.choices label{white-space:nowrap}
+.card{margin-top:15px;padding:12px;background:#203137;border:1px solid #44585b;border-radius:6px}
+.muted{color:#b8c8c3}.boundaries{stroke:#f1e2b4;stroke-width:1.6;fill:none}
+.routes{stroke:#fff0ba;stroke-width:2.3;stroke-dasharray:7 5;stroke-opacity:.75;fill:none}
+.pin{cursor:pointer;fill:#e5d4a9;outline:none}
+.pin circle{stroke:#17201c;stroke-width:1.9}.pin.capital,.pin.continent{fill:#ffdc74}
+.pin.dungeon{fill:#eb6f64}.pin.hazard,.pin.boss_spawn{fill:#f8a04a}
+.pin.selected circle,.pin:focus circle,.pin:hover circle{stroke:#fff;stroke-width:3.2;filter:drop-shadow(0 0 3px #111)}
+.pin text,.continent-name{font-weight:700;font-size:16px;paint-order:stroke;stroke:#1c2623;stroke-width:3.5px;stroke-linejoin:round;fill:#fff0c6;pointer-events:none}
+.continent-name{font-size:24px;letter-spacing:1px}.landmark{fill:#eaf6ff}
+ul{padding:0;margin:12px 0;list-style:none;display:grid;gap:6px}i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:9px}
+code{display:block;overflow-wrap:anywhere;margin-top:9px;color:#f6d674}a{color:#f6d674}
+@media(max-width:850px){main{display:flex;flex-direction:column}section{max-height:67vh}aside{border:0}}
+</style>
+<header><h1>세 대륙 검증 지도</h1><p class="muted">1:32 · X는 오른쪽, Z는 아래쪽 · 1픽셀 = 검증 월드 1블록</p>
+<div class="choices"><label><input type="checkbox" checked data-layer="politics">국경</label>
+<label><input type="checkbox" checked data-layer="route-layer">계획 도로</label>
+<label><input type="checkbox" checked data-kind="dungeon">던전</label>
+<label><input type="checkbox" checked data-kind="village">촌락</label></div></header>
+<main><section aria-label="대륙 지도"><svg viewBox="0 0 1800 1280" aria-label="전체 대륙 지도">
+<image href="continents-outline-terrain.png" width="1800" height="1280"/>
+<g id="politics">%%TERRITORIES%%</g><g id="route-layer" class="routes">%%ROADS%%</g>
+<text x="465" y="954" class="continent-name">솔라리스</text>
+<text x="1558" y="865" class="continent-name">카엘룸</text>
+<text x="1045" y="110" class="continent-name">애쉬벨</text>
+<text x="1744" y="70" class="continent-name landmark">↑ N</text>
+%%PINS%%</svg></section>
+<aside><h2>좌표 확인</h2><label for="site" class="muted">위치 선택</label>
+<select id="site">%%OPTIONS%%</select>
+<div class="card" aria-live="polite"><h2 id="name"></h2><p id="coord"></p><p id="area" class="muted"></p>
+<p id="concept"></p><p id="access" class="muted"></p><code id="cmd"></code>
+<button id="copy">게임 채팅 명령 복사</button></div>
+<p class="muted">대륙의 빈 곳을 클릭하면 X·Z를 표시합니다. 안전 착지와 Y는 등록 지점에서 확인할 수 있습니다.</p>
+<ul>%%LEGEND%%</ul>
+<a href="outline-locations.json">공통 좌표표 JSON</a></aside></main>
+<script>
+const points=%%LOCATIONS%%;
+const get=id=>document.getElementById(id), select=get('site'), svg=document.querySelector('svg');
+function show(id) {
+  const p=points[id];
+  select.value=id;
+  document.querySelector('.pin.selected')?.classList.remove('selected');
+  document.querySelector('.pin[data-id="'+id+'"]').classList.add('selected');
+  get('name').textContent=p.name;
+  get('coord').textContent=[p.x,p.y,p.z].join(', ');
+  get('area').textContent=[p.kingdom,p.rank].filter(Boolean).join(' · ');
+  get('concept').textContent=p.concept||'';
+  get('access').textContent=p.access||'';
+  get('cmd').textContent=p.teleport?'/tp @s '+[p.x+.5,p.y,p.z+.5].join(' '):'경관 표기 지점';
+  get('copy').disabled=!p.teleport;
+  get('copy').textContent='게임 채팅 명령 복사';
+}
+select.addEventListener('change',()=>show(select.value));
+document.querySelectorAll('.pin').forEach(pin=>{
+  pin.addEventListener('click',event=>{event.stopPropagation();show(pin.dataset.id);});
+  pin.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();show(pin.dataset.id);}});
+});
+svg.addEventListener('click',event=>{
+  const p=new DOMPoint(event.clientX,event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+  get('name').textContent='지도 좌표';
+  get('coord').textContent='X '+Math.floor(p.x)+' · Z '+Math.floor(p.y);
+  for(const id of ['area','concept','access','cmd'])get(id).textContent='';
+  get('copy').disabled=true;
+});
+document.querySelectorAll('input[type=checkbox]').forEach(input=>input.addEventListener('change',()=>{
+  if(input.dataset.layer)get(input.dataset.layer).style.display=input.checked?'':'none';
+  else document.querySelectorAll('.pin.'+input.dataset.kind).forEach(pin=>pin.style.display=input.checked?'':'none');
+}));
+get('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(get('cmd').textContent);get('copy').textContent='복사됨';}
+  catch{const range=document.createRange();range.selectNodeContents(get('cmd'));const s=getSelection();s.removeAllRanges();s.addRange(range);get('copy').textContent='Ctrl+C로 복사';}
+});
+show('test-hamlet');
+</script>
+</html>

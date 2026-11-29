@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "isekaicombat",
+  "version": "${version}",
+  "name": "이세계 근접전투 (1차 목표)",
+  "description": "견습검사 근접전투 · 철골렘 보스전 · HUD v5 · 상태창 · 훈련장 메뉴",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.isekai.combat.client.IsekaiCombatClientMod"
+    ]
+  },
+  "mixins": [
+    "isekaicombat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=5.2.2"
+  }
+}

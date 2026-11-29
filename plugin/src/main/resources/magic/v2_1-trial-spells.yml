@@ -1,0 +1,47 @@
+# RPG 총괄-22. V1 representative values, no full-catalog activation.
+version: "2.1-internal.1"
+casting:
+  # Reservation holds the full casting cost. The included 7 is part of that cost.
+  fire:
+    id: sk_mag_pyromancer_act_1
+    class-id: MAG_PYROMANCER
+    label: 고열 응축 화염탄
+    min-level: 18
+    base-intelligence: 18.0
+    intelligence-per-level: 0.76
+    injection-ticks: 40
+    cooldown-ticks: 10
+    mana: 14.0
+    included-reserve: 7.0
+    stamina: 6.0
+    tool: BLAZE_ROD
+    projectile-skin: FIRE_CHARGE
+  ice:
+    id: sk_mag_cryomancer_act_1
+    class-id: MAG_CRYOMANCER
+    label: 수막 급속 결빙진
+    min-level: 18
+    base-intelligence: 16.0
+    intelligence-per-level: 0.76
+    injection-ticks: 40
+    cooldown-ticks: 10
+    mana: 14.0
+    included-reserve: 7.0
+    stamina: 6.0
+    tool: BLAZE_ROD
+    projectile-skin: PACKED_ICE
+  rune:
+    id: sk_mag_rune_engraver_act_1
+    class-id: MAG_RUNE_ENGRAVER
+    label: 도체 마력회로 각인
+    min-level: 18
+    base-intelligence: 12.0
+    intelligence-per-level: 0.42
+    injection-ticks: 42
+    cooldown-ticks: 10
+    mana: 14.0
+    included-reserve: 7.0
+    stamina: 14.0
+    tool: IRON_NUGGET
+    base-conductivity: 0.25
+    conductivity-delta: 0.18

@@ -1,0 +1,13 @@
+{
+  "key.categories.isekaicombat": "Isekai Combat V1",
+  "key.isekaicombat.draw_sheathe": "Draw / Sheathe Weapon",
+  "key.isekaicombat.speed_up": "Speed Gear +",
+  "key.isekaicombat.speed_down": "Speed Gear -",
+  "key.isekaicombat.power_up": "Power Gear +",
+  "key.isekaicombat.power_down": "Power Gear -",
+  "key.isekaicombat.fast_thrust": "Fast Thrust",
+  "key.isekaicombat.skill": "Combat Skill",
+  "key.isekaicombat.dash": "Directional Dash",
+  "key.isekaicombat.roll": "Dodge Roll",
+  "key.isekaicombat.v1_menu": "V1 Diagnostic Menu"
+}

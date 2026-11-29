@@ -1,0 +1,16 @@
+# 이세계 근접전투 1차 목표 서버 설정
+# 전투 수치(기획서 02~06의 숫자)는 같은 폴더의 combat-tuning.json 에서 바꿉니다(처음 실행 때 기본값으로 생성).
+
+# 06번 1장 경기장(반지름 14). /train arena here 로 지금 위치를 중심으로 바꿀 수 있습니다.
+arena:
+  world: world
+  x: 0.5
+  y: -60
+  z: 0.5
+  # 서버 시작 때 경기장을 자동으로 짓기(시험 서버용)
+  buildOnStart: false
+
+# 훈련장 명령(/train, J 메뉴)을 OP가 아닌 사람도 쓰게 할지(혼자 쓰는 시험 서버용)
+train:
+  allowAll: false
+

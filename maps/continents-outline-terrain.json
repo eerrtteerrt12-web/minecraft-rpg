@@ -1,0 +1,71 @@
+{
+  "world": "world_three_continents_outline",
+  "scale": "1:32",
+  "projection": {
+    "min_x": 0,
+    "min_z": 0,
+    "width": 1800,
+    "depth": 1280,
+    "blocks_per_pixel": 1
+  },
+  "sea_level": 62,
+  "north": {
+    "previous_land_blocks": 53776,
+    "current_land_blocks": 91644,
+    "grass_blocks": 85400,
+    "area_increase_percent": 70.4,
+    "bounds_xz": [
+      628,
+      21,
+      1252,
+      263
+    ],
+    "surface_y": [
+      62,
+      83
+    ],
+    "ocean_rows_to_south": 109
+  },
+  "locations": {
+    "central": {
+      "x": 500,
+      "y": 149,
+      "z": 650,
+      "ground_y": 148,
+      "water_y": 62,
+      "frost": false
+    },
+    "second": {
+      "x": 1500,
+      "y": 144,
+      "z": 750,
+      "ground_y": 143,
+      "water_y": 62,
+      "frost": false
+    },
+    "north": {
+      "x": 950,
+      "y": 83,
+      "z": 145,
+      "ground_y": 82,
+      "water_y": 62,
+      "frost": false
+    },
+    "east_sea": {
+      "x": 1170,
+      "y": 63,
+      "z": 625,
+      "ground_y": 26,
+      "water_y": 62,
+      "frost": false
+    },
+    "north_sea": {
+      "x": 940,
+      "y": 63,
+      "z": 308,
+      "ground_y": 34,
+      "water_y": 62,
+      "frost": false
+    }
+  }
+}

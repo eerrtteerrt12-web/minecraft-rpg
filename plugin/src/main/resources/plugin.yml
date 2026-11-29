@@ -1,0 +1,78 @@
+name: IsekaiRpg
+version: 0.1.0
+main: com.isekai.rpg.IsekaiRpgPlugin
+api-version: "1.21"
+description: 이세계 멀티플레이 오픈월드 RPG 코어 플러그인
+authors:
+  - RPG 시스템·콘텐츠 직원
+commands:
+  status:
+    description: 상태창 UI 및 스탯 분배 열기
+    usage: /status [stat] [amount]
+    aliases:
+      - 상태창
+  rpg:
+    description: RPG 시스템 정보 및 프로파일 관리
+    usage: /rpg <info|profile|save>
+  quest:
+    description: 퀘스트 및 세력 평판 조회
+    usage: /quest [status|accept|complete|rep]
+  class:
+    description: 직업 및 전직 확인/선택
+    usage: /class [info|select|advance|hidden]
+  sayrpg:
+    description: 음성 통역 채널 테스트 및 대화 전송
+    usage: /sayrpg <targetLang> <message>
+  prologue:
+    description: 프롤로그 상태 확인 및 완료 처리
+    usage: /prologue [status|origin|complete]
+  rpgdev:
+    description: 개발 월드 지도 및 시험 아이템
+    usage: /rpgdev <map|installmap|givebook|giveegg|xp|hub>
+    permission: isekai.rpg.dev
+  hamletgolem:
+    description: 훈련용 철골렘 소환 및 시험장 초기화
+    usage: /hamletgolem <spawn|reset>
+    permission: isekai.rpg.dev
+  combatlog:
+    description: V1 전투 판정 틱 로그 조회 및 초기화 (개발자 전용)
+    usage: /combatlog [limit|episode <id>|clear]
+    permission: isekai.rpg.dev
+  v1hub:
+    description: V1 1인 테스트 허브 열기/전환 (V1 시험 월드 전용)
+    usage: /v1hub [pve|pvp|reset|unemployed]
+    permission: isekai.rpg.dev
+  v1stat:
+    description: V1 1인 테스트 8스탯/Control 편집 (V1 시험 월드 전용)
+    usage: /v1stat <self|opponent> <stat> <value> | control <override|clear>
+    permission: isekai.rpg.dev
+  v1golem:
+    description: V1 시험용 철골렘 전투 옵션 편집 (V1 시험 월드 전용)
+    usage: /v1golem <option> <value>
+    permission: isekai.rpg.dev
+  v1preset:
+    description: V1 단일변수 비교 프리셋 적용 (V1 시험 월드 전용)
+    usage: /v1preset <preset_id>
+    permission: isekai.rpg.dev
+  v1reset:
+    description: V1 개별/전체 에피소드 리셋 (V1 시험 월드 전용)
+    usage: /v1reset <hp|defense|stamina|stagger|speed|power|episode|unemployed>
+    permission: isekai.rpg.dev
+  v1scenario:
+    description: V1 다인/PvE 개입 시나리오 실행 (V1 시험 월드 전용)
+    usage: /v1scenario <3rd_join|3rd_leave|golem_interrupt|golem_resume>
+    permission: isekai.rpg.dev
+  v1magic:
+    description: V1 마법 주입과 각인 검증
+    usage: /v1magic <profile fire|ice|rune <level>|kit|cast fire|ice|rune [ticks]|status|cancel>
+    permission: isekai.rpg.dev
+  rpgreturn:
+    description: 카시안 인정, 엔딩 분기 및 현실 귀환
+    usage: /rpgreturn [status|qualify|choose <stay|return>|execute|recognize <player>|support <player>]
+permissions:
+  isekai.rpg.dev:
+    description: 개발자 지도 이동, 시험 아이템 지급 및 스폰알 사용
+    default: op
+  isekai.rpg.endgame.manage:
+    description: 신뢰된 카시안 인정 및 귀환 지원 처리
+    default: op
