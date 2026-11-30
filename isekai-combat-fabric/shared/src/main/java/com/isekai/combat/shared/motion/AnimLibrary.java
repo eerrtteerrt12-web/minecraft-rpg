@@ -17,7 +17,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Blockbench/GeckoLib 형식 {@code .animation.json} 판독기. 회전(도)·위치(픽셀) 키프레임을 Catmull-Rom 곡선으로 샘플링한다
+ * Blockbench/GeckoLib 형식 {@code .animation.json} 판독기. 회전(도)·위치(픽셀) 키프레임을 비등간격 단조 3차 에르미트 곡선으로 샘플링한다
  * (02번 12장: 체크포인트 사이를 직선으로 잇지 않고 모션 곡선을 그대로 샘플링).
  * 시간은 틱(20틱 = 1초) 단위로 다룬다. {@code timeline}의 표식(active_start, active_end 등)도 읽는다.
  */
@@ -40,25 +40,59 @@ public final class AnimLibrary {
                 if (t <= keys.get(i + 1).tick()) { seg = i; break; }
             }
             Key k1 = keys.get(seg), k2 = keys.get(seg + 1);
-            double span = Math.max(1e-9, k2.tick() - k1.tick());
-            double u = Math.max(0, Math.min(1, (t - k1.tick()) / span));
+            double dt1 = Math.max(1e-6, k2.tick() - k1.tick());
+            double u = Math.max(0.0, Math.min(1.0, (t - k1.tick()) / dt1));
             Vec3 p1 = k1.value(), p2 = k2.value();
             if (k2.linear() || p1.distanceTo(p2) < 1e-9) return Vec3.lerp(p1, p2, u);
-            // 끝 키는 같은 간격으로 연장(Blockbench 방식과 같은 결과)
-            Vec3 p0 = seg > 0 ? keys.get(seg - 1).value() : p1.add(p1.sub(p2));
+            // 이웃 키의 시간 간격(비등간격 보정). 끝 키는 같은 간격·같은 기울기로 연장
+            double dt0 = seg > 0 ? Math.max(1e-6, k1.tick() - keys.get(seg - 1).tick()) : dt1;
+            double dt2 = seg + 2 < n ? Math.max(1e-6, keys.get(seg + 2).tick() - k2.tick()) : dt1;
+            Vec3 p0 = seg > 0 ? keys.get(seg - 1).value() : p1.sub(p2.sub(p1));
             Vec3 p3 = seg + 2 < n ? keys.get(seg + 2).value() : p2.add(p2.sub(p1));
-            return catmull(p0, p1, p2, p3, u);
+            return new Vec3(hermiteClamped(p0.x(), p1.x(), p2.x(), p3.x(), dt0, dt1, dt2, u),
+                    hermiteClamped(p0.y(), p1.y(), p2.y(), p3.y(), dt0, dt1, dt2, u),
+                    hermiteClamped(p0.z(), p1.z(), p2.z(), p3.z(), dt0, dt1, dt2, u));
         }
 
-        private static Vec3 catmull(Vec3 p0, Vec3 p1, Vec3 p2, Vec3 p3, double u) {
-            double u2 = u * u, u3 = u2 * u;
-            return new Vec3(c(p0.x(), p1.x(), p2.x(), p3.x(), u, u2, u3),
-                    c(p0.y(), p1.y(), p2.y(), p3.y(), u, u2, u3),
-                    c(p0.z(), p1.z(), p2.z(), p3.z(), u, u2, u3));
-        }
+        /**
+         * 비등간격 3차 에르미트 보간 + Fritsch-Carlson 단조 클램핑. 구간 [y1, y2] 를 u∈[0,1] 로 샘플링한다.
+         * 접선은 이웃 구간 기울기의 시간 가중 평균이고, 기울기 부호가 바뀌는 키에서는 0, 크기는 3배 이하로 눌러
+         * 오버슈팅을 막는다.
+         */
+        private static double hermiteClamped(double y0, double y1, double y2, double y3,
+                                             double dt0, double dt1, double dt2, double u) {
+            double s0 = (y1 - y0) / dt0;
+            double s1 = (y2 - y1) / dt1;
+            double s2 = (y3 - y2) / dt2;
 
-        private static double c(double a, double b, double cc, double d, double u, double u2, double u3) {
-            return 0.5 * ((2 * b) + (-a + cc) * u + (2 * a - 5 * b + 4 * cc - d) * u2 + (-a + 3 * b - 3 * cc + d) * u3);
+            double m1 = (dt0 * s1 + dt1 * s0) / (dt0 + dt1);
+            double m2 = (dt1 * s2 + dt2 * s1) / (dt1 + dt2);
+
+            if (Math.abs(s1) < 1e-9) {
+                m1 = 0.0;
+                m2 = 0.0;
+            } else {
+                if (s0 * s1 <= 0.0) m1 = 0.0;
+                else {
+                    double maxM1 = 3.0 * Math.min(Math.abs(s0), Math.abs(s1));
+                    if (Math.abs(m1) > maxM1) m1 = Math.copySign(maxM1, s1);
+                }
+                if (s1 * s2 <= 0.0) m2 = 0.0;
+                else {
+                    double maxM2 = 3.0 * Math.min(Math.abs(s1), Math.abs(s2));
+                    if (Math.abs(m2) > maxM2) m2 = Math.copySign(maxM2, s1);
+                }
+            }
+
+            double t1 = m1 * dt1;
+            double t2 = m2 * dt1;
+            double u2 = u * u;
+            double u3 = u2 * u;
+            double h00 = 2.0 * u3 - 3.0 * u2 + 1.0;
+            double h10 = u3 - 2.0 * u2 + u;
+            double h01 = -2.0 * u3 + 3.0 * u2;
+            double h11 = u3 - u2;
+            return h00 * y1 + h10 * t1 + h01 * y2 + h11 * t2;
         }
     }
 

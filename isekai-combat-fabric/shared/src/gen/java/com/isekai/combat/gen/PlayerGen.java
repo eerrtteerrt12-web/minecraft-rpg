@@ -179,18 +179,23 @@ final class PlayerGen {
                 Vec3 d = tip.sub(hilt).normalize();
                 c += 0.8 * (1 - d.dot(u));
             }
-            c += 3e-5 * (x[3] * x[3] + x[4] * x[4] + x[5] * x[5]);
-            c += 2e-5 * (sq(x[0] - ra0.x()) + sq(x[1] - ra0.y()) + sq(x[2] - ra0.z()));
-            c += 1e-5 * (sq(x[3] - ri0.x()) + sq(x[4] - ri0.y()) + sq(x[5] - ri0.z()));
+            // 해부학적 관절 가동범위 + 칼이 몸통을 뚫지 않게
+            c += jointPenalty(x);
+            c += bodyClipPenalty(hilt) + bodyClipPenalty(Vec3.lerp(hilt, tip, 0.25));
+            // 손목은 덜 꺾고, 이전 키와 이어지게(연속성)
+            c += 5e-5 * (x[3] * x[3] + x[4] * x[4] + x[5] * x[5]);
+            c += 8e-5 * (sq(x[0] - ra0.x()) + sq(x[1] - ra0.y()) + sq(x[2] - ra0.z()));
+            c += 5e-5 * (sq(x[3] - ri0.x()) + sq(x[4] - ri0.y()) + sq(x[5] - ri0.z()));
             if (k.freeBody) c += 0.002 * (x[6] * x[6] + x[7] * x[7]) + 0.01 * x[8] * x[8];
             else c += 10 * (x[6] * x[6] + x[7] * x[7] + x[8] * x[8]);
             return c;
         };
         double[] best = Minimizer.minimize(cost, start, 25, 2500, 2);
         double bestV = cost.applyAsDouble(best);
+        double spread = (prev == null) ? 90.0 : 45.0;
         for (int i = 0; i < 8; i++) {
             double[] s = start.clone();
-            for (int j = 0; j < 6; j++) s[j] += (RNG.nextDouble() - 0.5) * 120;
+            for (int j = 0; j < 6; j++) s[j] += (RNG.nextDouble() - 0.5) * spread;
             double[] r = Minimizer.minimize(cost, s, 25, 2500, 1);
             double v = cost.applyAsDouble(r);
             if (v < bestV) { bestV = v; best = r; }
@@ -199,6 +204,33 @@ final class PlayerGen {
         RigPose rp = eval(p);
         if (k.twoHand) solveLeftHandOnGrip(p, rp);
         return p;
+    }
+
+    /** v 가 [min, max] 를 벗어난 만큼의 제곱(소프트 페널티) */
+    static double band(double v, double min, double max) {
+        if (v < min) return sq(min - v);
+        if (v > max) return sq(v - max);
+        return 0.0;
+    }
+
+    /** 해부학적 관절 가동범위. x[0..2] = right_arm(어깨 pitch, yaw, roll), x[3..5] = right_item(손목 pitch, yaw, roll) */
+    static double jointPenalty(double[] x) {
+        double p = 0.0;
+        p += band(x[0], -175.0, 55.0) + band(x[1], -75.0, 75.0) + band(x[2], -70.0, 85.0);
+        p += band(x[3], -85.0, 85.0) + band(x[4], -70.0, 70.0) + band(x[5], -95.0, 95.0);
+        return 2.5e-3 * p;
+    }
+
+    /** 점이 몸통 상자(|x|<0.22, 0.70<y<1.55, |z|<0.18 블록) 안에 들어간 깊이의 제곱 */
+    static double bodyClipPenalty(Vec3 pt) {
+        double dx = 0.22 - Math.abs(pt.x());
+        double dy = Math.min(pt.y() - 0.70, 1.55 - pt.y());
+        double dz = 0.18 - Math.abs(pt.z());
+        if (dx > 0 && dy > 0 && dz > 0) {
+            double pen = Math.min(dx, Math.min(dy, dz));
+            return 50.0 * pen * pen;
+        }
+        return 0.0;
     }
 
     /** 하체(골반·다리)만 넣은 자세 */
@@ -352,9 +384,37 @@ final class PlayerGen {
         if (endPose != null) out.put(total, endPose.copy());
         all.addAll(out.values());
         normalize(all);
+        unwrapPoses(all);
         for (Map.Entry<Double, Pose> e : out.entrySet()) writePose(c, e.getKey(), e.getValue());
         solved.put(name, out);
         return out;
+    }
+
+    /** 각도를 (−180, 180] 범위로 */
+    static double wrapDeg(double d) {
+        d = d % 360.0;
+        if (d > 180.0) d -= 360.0;
+        if (d < -180.0) d += 360.0;
+        return d;
+    }
+
+    /** 시간 순서대로 각 뼈의 오일러 각이 직전 키와 180도 넘게 벌어지지 않게 최단 경로로 언래핑(역회전 방지) */
+    static void unwrapPoses(List<Pose> poses) {
+        if (poses.size() < 2) return;
+        Pose prev = poses.get(0);
+        for (int i = 1; i < poses.size(); i++) {
+            Pose curr = poses.get(i);
+            for (String b : curr.rot.keySet()) {
+                Vec3 pr = prev.r(b);
+                Vec3 cr = curr.r(b);
+                curr.rot.put(b, new Vec3(
+                        pr.x() + wrapDeg(cr.x() - pr.x()),
+                        pr.y() + wrapDeg(cr.y() - pr.y()),
+                        pr.z() + wrapDeg(cr.z() - pr.z())
+                ));
+            }
+            prev = curr;
+        }
     }
 
     /** 생성한 클립의 t 시각 자세(콤보 연결용) */
@@ -470,9 +530,11 @@ final class PlayerGen {
         arm(a6, 15, 0, -15);
         K a7 = legs(body(tip(k(9), -0.45, 0.35, 0.90), 28, -28, 0, 0, 0, 1.2), -34, 28, -12, 5.5, -0.7);
         arm(a7, 20, 0, -18);
+        K a7_ft = legs(body(tip(k(10.5), -0.48, 0.32, 0.82), 29, -30, 0, 0, 0, 1.25), -34, 28, -13, 5.6, -0.75);
+        arm(a7_ft, 22, 0, -18);
         K a8 = legs(body(tip(k(13), -0.40, 0.45, 0.95), 20, -20, 0, 0, 0, 0.8), -30, 24, -8, 5.0, -0.4);
         arm(a8, 10, 0, -15);
-        sword(a, "slash_1", 17, false, IDLE, IDLE, a1, a2, a3, a4, a5, a6, a7, a8);
+        sword(a, "slash_1", 17, false, IDLE, IDLE, a1, a2, a3, a4, a5, a6, a7, a7_ft, a8);
         clipMarkers(a, "slash_1", 5, 9, 11, 9);
 
         // ===== MO-07 베기 2타: 아래 왼쪽에서 가운데를 지나 위 오른쪽으로 올려베기(손목을 뒤집고, 웅크렸다 일어서며 오른발을 내디딤)
@@ -491,9 +553,11 @@ final class PlayerGen {
         arm(b5, -30, 0, -15);
         K b6 = legs(body(tip(k(8), 1.00, 2.75, 0.35), -10, 32, 0, 0, 0, 0.5), 14, -24, 14, 6.6, 0.5);
         arm(b6, -35, 0, -15);
+        K b6_ft = legs(body(tip(k(9.5), 0.98, 2.78, 0.28), -11, 34, 0, 0, 0, 0.55), 15, -24, 15, 6.5, 0.5);
+        arm(b6_ft, -36, 0, -15);
         K b7 = legs(body(tip(k(12), 0.85, 2.35, 0.40), -6, 26, 0, 0, 0, 0.4), 10, -18, 10, 5.0, 0.2);
         arm(b7, -30, 0, -15);
-        sword(a, "slash_2", 16, false, s2start, IDLE, b1, b2, b3, b4, b5, b6, b7);
+        sword(a, "slash_2", 16, false, s2start, IDLE, b1, b2, b3, b4, b5, b6, b6_ft, b7);
         clipMarkers(a, "slash_2", 4, 8, 11, 8);
 
         // ===== MO-08 베기 3타(마무리): 오른쪽 뒤로 크게 감았다가 왼발을 내디디며 가슴 높이 수평으로 크게 휩쓸기
@@ -514,9 +578,11 @@ final class PlayerGen {
         arm(c6, 15, 0, -20);
         K c7 = legs(body(tip(k(11), -1.55, 1.35, 0.35), 8, -55, 0, 0, 0, 0.8), -32, 28, -25, 8.0, -1.5);
         arm(c7, 25, 0, -25);
+        K c7_ft = legs(body(tip(k(13.0), -1.58, 1.25, 0.20), 9, -58, 0, 0, 0, 0.75), -31, 27, -26, 7.8, -1.4);
+        arm(c7_ft, 24, 0, -24);
         K c8 = legs(body(tip(k(16), -1.35, 1.00, 0.50), 10, -45, 0, 0, 0, 0.6), -28, 24, -18, 7.0, -1.0);
         arm(c8, 15, 0, -20);
-        sword(a, "slash_3", 22, false, s3start, IDLE, c1, c2, c3, c4, c5, c6, c7, c8);
+        sword(a, "slash_3", 22, false, s3start, IDLE, c1, c2, c3, c4, c5, c6, c7, c7_ft, c8);
         clipMarkers(a, "slash_3", 7, 11, -1, 17);
         a.clipsOut.get("slash_3").marker(0, "heavy");
 
@@ -766,7 +832,9 @@ final class PlayerGen {
         kk.bodyRot = v(6, twist, 0);
         kk.leftArm = v(leftArmX, 0, -10);
         kk.freeBody = false;
-        return solveSword(kk, LOCO_PREV);
+        Pose p = solveSword(kk, LOCO_PREV);
+        LOCO_PREV = p;
+        return p;
     }
 
     /** 달리기 키 하나: 상체 숙임, 검은 오른쪽 아래로 끌듯이 칼끝이 뒤 */
@@ -775,7 +843,9 @@ final class PlayerGen {
         kk.bodyRot = v(16, twist, 0);
         kk.leftArm = v(leftArmX, 0, -12);
         kk.freeBody = false;
-        return solveSword(kk, LOCO_PREV);
+        Pose p = solveSword(kk, LOCO_PREV);
+        LOCO_PREV = p;
+        return p;
     }
 
     /** 맨손 가드 팔 + 걷기/달리기 하체·몸통 */
