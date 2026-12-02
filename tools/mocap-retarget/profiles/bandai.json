@@ -1,0 +1,10 @@
+{
+  "description": "Bandai Namco Research Motion Dataset 1/2 (BVH, 30fps, 22관절)",
+  "joints": {
+    "hips": "Hips", "spine": "Spine", "chest": "Chest", "neck": "Neck", "head": "Head",
+    "shoulder_l": "Shoulder_L", "upperarm_l": "UpperArm_L", "lowerarm_l": "LowerArm_L", "hand_l": "Hand_L",
+    "shoulder_r": "Shoulder_R", "upperarm_r": "UpperArm_R", "lowerarm_r": "LowerArm_R", "hand_r": "Hand_R",
+    "upperleg_l": "UpperLeg_L", "lowerleg_l": "LowerLeg_L", "foot_l": "Foot_L", "toes_l": "Toes_L",
+    "upperleg_r": "UpperLeg_R", "lowerleg_r": "LowerLeg_R", "foot_r": "Foot_R", "toes_r": "Toes_R"
+  }
+}
