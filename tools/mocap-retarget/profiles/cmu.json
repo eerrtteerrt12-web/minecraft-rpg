@@ -1,0 +1,10 @@
+{
+  "description": "CMU Graphics Lab Motion Capture Database (cgspeed BVH 변환본, 120fps)",
+  "joints": {
+    "hips": "Hips", "spine": "Spine", "chest": "Spine1", "neck": "Neck1", "head": "Head",
+    "shoulder_l": "LeftShoulder", "upperarm_l": "LeftArm", "lowerarm_l": "LeftForeArm", "hand_l": "LeftHand",
+    "shoulder_r": "RightShoulder", "upperarm_r": "RightArm", "lowerarm_r": "RightForeArm", "hand_r": "RightHand",
+    "upperleg_l": "LeftUpLeg", "lowerleg_l": "LeftLeg", "foot_l": "LeftFoot", "toes_l": "LeftToeBase",
+    "upperleg_r": "RightUpLeg", "lowerleg_r": "RightLeg", "foot_r": "RightFoot", "toes_r": "RightToeBase"
+  }
+}

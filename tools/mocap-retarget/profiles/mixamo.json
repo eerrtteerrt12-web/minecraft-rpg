@@ -1,0 +1,10 @@
+{
+  "description": "Mixamo 캐릭터(FBX 를 Blender 로 BVH 내보내기 한 것). 이름 앞 'mixamorig:' 가 붙어 있으면 그대로 둠",
+  "joints": {
+    "hips": "mixamorig:Hips", "spine": "mixamorig:Spine1", "chest": "mixamorig:Spine2", "neck": "mixamorig:Neck", "head": "mixamorig:Head",
+    "shoulder_l": "mixamorig:LeftShoulder", "upperarm_l": "mixamorig:LeftArm", "lowerarm_l": "mixamorig:LeftForeArm", "hand_l": "mixamorig:LeftHand",
+    "shoulder_r": "mixamorig:RightShoulder", "upperarm_r": "mixamorig:RightArm", "lowerarm_r": "mixamorig:RightForeArm", "hand_r": "mixamorig:RightHand",
+    "upperleg_l": "mixamorig:LeftUpLeg", "lowerleg_l": "mixamorig:LeftLeg", "foot_l": "mixamorig:LeftFoot", "toes_l": "mixamorig:LeftToeBase",
+    "upperleg_r": "mixamorig:RightUpLeg", "lowerleg_r": "mixamorig:RightLeg", "foot_r": "mixamorig:RightFoot", "toes_r": "mixamorig:RightToeBase"
+  }
+}
